@@ -1,28 +1,61 @@
 {
- "at": "2026-11-29T00:30-05:00",
+ "at": "2026-11-29T09:42-05:00",
  "failed": [],
  "refused": {
   "2026": [
    "Arizona State",
-   "Ohio"
+   "Coastal Carolina",
+   "Colorado",
+   "Colorado State",
+   "Delaware",
+   "Florida International",
+   "Missouri State",
+   "Navy",
+   "Ohio",
+   "SMU",
+   "South Florida",
+   "Virginia Tech"
   ]
  },
  "registry_teams": {
   "2026": 138
  },
- "new_refusals": {},
+ "new_refusals": {
+  "2026": [
+   "Coastal Carolina",
+   "Colorado",
+   "Colorado State",
+   "Delaware",
+   "Florida International",
+   "Missouri State",
+   "Navy",
+   "SMU",
+   "South Florida",
+   "Virginia Tech"
+  ]
+ },
  "log": [
-  "quick check: new final 2026-11-28 Tennessee Volunteers at Vanderbilt Commodores",
+  "quick check: new final 2026-11-28 Arizona State Sun Devils at Arizona Wildcats",
   "[registry] 2026: 138 teams on the cfbstats index, 138 joined to ESPN ids",
   "[team] Arizona State 2026 REFUSED by validator",
+  "[team] Coastal Carolina 2026 REFUSED by validator",
+  "[team] Colorado 2026 REFUSED by validator",
+  "[team] Colorado State 2026 REFUSED by validator",
+  "[team] Delaware 2026 REFUSED by validator",
+  "[team] Florida International 2026 REFUSED by validator",
+  "[team] Missouri State 2026 REFUSED by validator",
+  "[team] Navy 2026 REFUSED by validator",
   "[team] Ohio 2026 REFUSED by validator",
-  "[team] 2026: 138 registry teams; 0 sealed, 136 collected, 2 refused by the validator, 0 failed",
-  "[natref] 2026 qb: 47 players stored (0 game logs fetched, 47 unchanged)",
-  "[natref] 2026 rb: 46 players stored (0 game logs fetched, 46 unchanged)",
-  "[natref] 2026 wr: 55 players stored (0 game logs fetched, 55 unchanged)",
+  "[team] SMU 2026 REFUSED by validator",
+  "[team] South Florida 2026 REFUSED by validator",
+  "[team] Virginia Tech 2026 REFUSED by validator",
+  "[team] 2026: 138 registry teams; 0 sealed, 126 collected, 12 refused by the validator, 0 failed",
+  "[natref] 2026 qb: 45 players stored (31 game logs fetched, 14 unchanged)",
+  "[natref] 2026 rb: 44 players stored (32 game logs fetched, 12 unchanged)",
+  "[natref] 2026 wr: 56 players stored (44 game logs fetched, 12 unchanged)",
   "[cfp] committee Top 25 unchanged since Week 13 (2026-11-24); no new snapshot",
   "FAILED sections: none",
-  "[team] 2026: 2 team seasons refused by the validator"
+  "[team] 2026: 12 team seasons refused by the validator (new since the last run: Coastal Carolina, Colorado, Colorado State, Delaware, Florida International, Missouri State, Navy, SMU, South Florida, Virginia Tech)"
  ],
  "finals_seen": [
   "401856634",
@@ -241,6 +274,8 @@
   "401856870",
   "401856871",
   "401856872",
+  "401856873",
+  "401856874",
   "401856875",
   "401856876",
   "401856877",
@@ -544,6 +579,8 @@
   "401860924",
   "401860925",
   "401860926",
+  "401860927",
+  "401860928",
   "401860929",
   "401861962",
   "401861963",
@@ -697,6 +734,7 @@
   "401864544",
   "401864545",
   "401864546",
+  "401864547",
   "401864548",
   "401864549",
   "401864550",
