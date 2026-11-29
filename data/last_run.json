@@ -1,34 +1,28 @@
 {
- "at": "2026-11-28T19:55-05:00",
+ "at": "2026-11-29T00:30-05:00",
  "failed": [],
  "refused": {
   "2026": [
    "Arizona State",
-   "Colorado State",
    "Ohio"
   ]
  },
  "registry_teams": {
   "2026": 138
  },
- "new_refusals": {
-  "2026": [
-   "Ohio"
-  ]
- },
+ "new_refusals": {},
  "log": [
-  "quick check: new final 2026-11-28 Georgia Tech Yellow Jackets at Georgia Bulldogs",
+  "quick check: new final 2026-11-28 Tennessee Volunteers at Vanderbilt Commodores",
   "[registry] 2026: 138 teams on the cfbstats index, 138 joined to ESPN ids",
   "[team] Arizona State 2026 REFUSED by validator",
-  "[team] Colorado State 2026 REFUSED by validator",
   "[team] Ohio 2026 REFUSED by validator",
-  "[team] 2026: 138 registry teams; 0 sealed, 135 collected, 3 refused by the validator, 0 failed",
-  "[natref] 2026 qb: 47 players stored (13 game logs fetched, 34 unchanged)",
-  "[natref] 2026 rb: 46 players stored (9 game logs fetched, 37 unchanged)",
-  "[natref] 2026 wr: 55 players stored (11 game logs fetched, 44 unchanged)",
+  "[team] 2026: 138 registry teams; 0 sealed, 136 collected, 2 refused by the validator, 0 failed",
+  "[natref] 2026 qb: 47 players stored (0 game logs fetched, 47 unchanged)",
+  "[natref] 2026 rb: 46 players stored (0 game logs fetched, 46 unchanged)",
+  "[natref] 2026 wr: 55 players stored (0 game logs fetched, 55 unchanged)",
   "[cfp] committee Top 25 unchanged since Week 13 (2026-11-24); no new snapshot",
   "FAILED sections: none",
-  "[team] 2026: 3 team seasons refused by the validator (new since the last run: Ohio)"
+  "[team] 2026: 2 team seasons refused by the validator"
  ],
  "finals_seen": [
   "401856634",
@@ -132,6 +126,7 @@
   "401856754",
   "401856755",
   "401856756",
+  "401856757",
   "401856758",
   "401856759",
   "401856760",
@@ -139,6 +134,7 @@
   "401856762",
   "401856763",
   "401856764",
+  "401856765",
   "401856766",
   "401856767",
   "401856768",
@@ -247,6 +243,7 @@
   "401856872",
   "401856875",
   "401856876",
+  "401856877",
   "401856878",
   "401856879",
   "401856880",
@@ -370,6 +367,7 @@
   "401858312",
   "401858313",
   "401858314",
+  "401858315",
   "401858316",
   "401858317",
   "401858422",
@@ -488,8 +486,10 @@
   "401858535",
   "401858536",
   "401858537",
+  "401858538",
   "401858539",
   "401858540",
+  "401858541",
   "401858542",
   "401858543",
   "401858544",
@@ -543,6 +543,8 @@
   "401860923",
   "401860924",
   "401860925",
+  "401860926",
+  "401860929",
   "401861962",
   "401861963",
   "401861964",
@@ -695,6 +697,7 @@
   "401864544",
   "401864545",
   "401864546",
+  "401864548",
   "401864549",
   "401864550",
   "401864570",
