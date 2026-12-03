@@ -108,7 +108,7 @@ REFUSED: team-season Ohio 2026: ESPN box scores disagree with cfbstats season to
 [team] Purdue 2026: no new games; still matches cfbstats
 [team] Rice 2026: no new games; still matches cfbstats
 [team] Rutgers 2026: no new games; still matches cfbstats
-REFUSED: team-season SMU 2026: ESPN box scores disagree with cfbstats season totals {'rush_yds': (1705, 1689)} (ESPN, cfbstats)
+REFUSED: team-season SMU 2026: ESPN box scores disagree with cfbstats season totals {'rush_yds': (1705, 1688)} (ESPN, cfbstats)
 [team] SMU 2026 REFUSED by validator
 [team] Sacramento State 2026: no new games; still matches cfbstats
 [team] Sam Houston 2026: no new games; still matches cfbstats
@@ -187,11 +187,11 @@ REFUSED: team-season UTSA 2024: ESPN box scores disagree with cfbstats season to
 REFUSED: team-season West Virginia 2024: ESPN box scores disagree with cfbstats season totals {'rush_yds': (2536, 2518)} (ESPN, cfbstats)
 [team] West Virginia 2024 REFUSED by validator
 [team] 2024: 134 registry teams; 124 sealed, 0 collected, 10 refused by the validator, 0 failed
-[natref] 2026 qb: 45 players stored (0 game logs fetched, 45 unchanged)
+[natref] 2026 qb: 45 players stored (1 game logs fetched, 44 unchanged)
 STORED natref 2026 qb: 45 players through 2026-11-28
-[natref] 2026 rb: 44 players stored (0 game logs fetched, 44 unchanged)
+[natref] 2026 rb: 44 players stored (1 game logs fetched, 43 unchanged)
 STORED natref 2026 rb: 44 players through 2026-11-28
-[natref] 2026 wr: 56 players stored (0 game logs fetched, 56 unchanged)
+[natref] 2026 wr: 56 players stored (2 game logs fetched, 54 unchanged)
 STORED natref 2026 wr: 56 players through 2026-11-28
 [natref] 2025 qb: sealed (45 players)
 [natref] 2025 rb: sealed (51 players)
@@ -199,7 +199,8 @@ STORED natref 2026 wr: 56 players through 2026-11-28
 [natref] 2024 qb: sealed (47 players)
 [natref] 2024 rb: sealed (45 players)
 [natref] 2024 wr: sealed (60 players)
-[cfp] no committee poll in ESPN's rankings feed right now (normal between releases); latest stored Week 13 (2026-11-24); no new snapshot
+STORED cfp Week 14 (2026-12-01): committee 25, ours 25, agreement 92%
+[cfp] Week 14 (2026-12-01): snapshot stored; agreement 92%, overlap 23/25, Top 12 overlap 11/12; WAB Top 12 overlap 11/12, bubble 14.61
 FAILED sections: none
 [team] 2026: 12 team seasons refused by the validator
 [team] 2025: 5 team seasons refused by the validator
