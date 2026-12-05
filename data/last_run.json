@@ -1,5 +1,5 @@
 {
- "at": "2026-12-05T00:55-05:00",
+ "at": "2026-12-05T10:13-05:00",
  "failed": [],
  "refused": {
   "2026": [
@@ -22,7 +22,7 @@
  },
  "new_refusals": {},
  "log": [
-  "quick check: new final 2026-12-04 Texas Tech Red Raiders at Utah Utes",
+  "quick check: new final 2026-12-04 North Dakota State Bison at New Mexico Lobos",
   "[registry] 2026: 138 teams on the cfbstats index, 138 joined to ESPN ids",
   "[team] Arizona State 2026 REFUSED by validator",
   "[team] Coastal Carolina 2026 REFUSED by validator",
@@ -37,9 +37,9 @@
   "[team] South Florida 2026 REFUSED by validator",
   "[team] Virginia Tech 2026 REFUSED by validator",
   "[team] 2026: 138 registry teams; 0 sealed, 126 collected, 12 refused by the validator, 0 failed",
-  "[natref] 2026 qb: 45 players stored (0 game logs fetched, 45 unchanged)",
-  "[natref] 2026 rb: 44 players stored (0 game logs fetched, 44 unchanged)",
-  "[natref] 2026 wr: 56 players stored (0 game logs fetched, 56 unchanged)",
+  "[natref] 2026 qb: 43 players stored (5 game logs fetched, 38 unchanged)",
+  "[natref] 2026 rb: 44 players stored (5 game logs fetched, 39 unchanged)",
+  "[natref] 2026 wr: 55 players stored (4 game logs fetched, 51 unchanged)",
   "[cfp] committee Top 25 unchanged since Week 14 (2026-12-01); no new snapshot",
   "FAILED sections: none",
   "[team] 2026: 12 team seasons refused by the validator"
@@ -939,6 +939,7 @@
   "401871100",
   "401871101",
   "401871102",
-  "401871103"
+  "401871103",
+  "401874049"
  ]
 }
