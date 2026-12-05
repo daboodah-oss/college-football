@@ -4127,11 +4127,28 @@
        "to_gained": 1,
        "third_conv": 5,
        "third_att": 13
+      },
+      {
+       "event": "401869542",
+       "date": "2026-12-04",
+       "opp": "Boise State",
+       "opp_id": "68",
+       "site": "A",
+       "pf": 17,
+       "pa": 28,
+       "result": "L 17-28",
+       "total_yds": 286,
+       "rush_yds": 152,
+       "pass_yds": 134,
+       "to_lost": 1,
+       "to_gained": 1,
+       "third_conv": 4,
+       "third_att": 13
       }
      ],
      "complete": false,
-     "retrieved_at": "2026-11-29T14:36+00:00",
-     "check": "cfbstats season totals matched through 2026-11-28",
+     "retrieved_at": "2026-12-05T05:55+00:00",
+     "check": "not cross-checked yet: cfbstats is through 2026-11-28, ESPN's latest game is 2026-12-04",
      "cfbstats_url": "https://cfbstats.com/2026/team/626/index.html"
     },
     "2024": {
@@ -10941,11 +10958,28 @@
        "to_gained": 2,
        "third_conv": 5,
        "third_att": 12
+      },
+      {
+       "event": "401869535",
+       "date": "2026-12-04",
+       "opp": "Liberty",
+       "opp_id": "2335",
+       "site": "A",
+       "pf": 20,
+       "pa": 17,
+       "result": "W 20-17",
+       "total_yds": 327,
+       "rush_yds": 135,
+       "pass_yds": 192,
+       "to_lost": 1,
+       "to_gained": 0,
+       "third_conv": 7,
+       "third_att": 12
       }
      ],
      "complete": false,
-     "retrieved_at": "2026-11-29T14:32+00:00",
-     "check": "cfbstats season totals matched through 2026-11-28, except passing yards 2,747 in ESPN box scores vs 2,742 on cfbstats; total yards 4,632 in ESPN box scores vs 4,627 on cfbstats; third-down attempts 137 in ESPN box scores vs 138 on cfbstats; third-down conversions 59 in ESPN box scores vs 60 on cfbstats",
+     "retrieved_at": "2026-12-05T05:55+00:00",
+     "check": "not cross-checked yet: cfbstats is through 2026-11-28, ESPN's latest game is 2026-12-04",
      "cfbstats_url": "https://cfbstats.com/2026/team/315/index.html"
     },
     "2025": {
@@ -15700,11 +15734,28 @@
        "to_gained": 2,
        "third_conv": 7,
        "third_att": 9
+      },
+      {
+       "event": "401869542",
+       "date": "2026-12-04",
+       "opp": "San Diego State",
+       "opp_id": "21",
+       "site": "H",
+       "pf": 28,
+       "pa": 17,
+       "result": "W 28-17",
+       "total_yds": 361,
+       "rush_yds": 178,
+       "pass_yds": 183,
+       "to_lost": 1,
+       "to_gained": 1,
+       "third_conv": 8,
+       "third_att": 14
       }
      ],
      "complete": false,
-     "retrieved_at": "2026-11-29T14:31+00:00",
-     "check": "cfbstats season totals matched through 2026-11-28",
+     "retrieved_at": "2026-12-05T05:54+00:00",
+     "check": "not cross-checked yet: cfbstats is through 2026-11-28, ESPN's latest game is 2026-12-04",
      "cfbstats_url": "https://cfbstats.com/2026/team/66/index.html"
     },
     "2025": {
@@ -46721,11 +46772,28 @@
        "to_gained": 0,
        "third_conv": 7,
        "third_att": 13
+      },
+      {
+       "event": "401869533",
+       "date": "2026-12-04",
+       "opp": "Texas Tech",
+       "opp_id": "2641",
+       "site": "N",
+       "pf": 34,
+       "pa": 33,
+       "result": "W 34-33",
+       "total_yds": 523,
+       "rush_yds": 122,
+       "pass_yds": 401,
+       "to_lost": 1,
+       "to_gained": 0,
+       "third_conv": 6,
+       "third_att": 15
       }
      ],
      "complete": false,
-     "retrieved_at": "2026-11-29T00:53+00:00",
-     "check": "cfbstats season totals matched through 2026-11-27, except turnovers gained 19 in ESPN box scores vs 20 on cfbstats",
+     "retrieved_at": "2026-12-05T05:55+00:00",
+     "check": "not cross-checked yet: cfbstats is through 2026-11-28, ESPN's latest game is 2026-12-04",
      "cfbstats_url": "https://cfbstats.com/2026/team/732/index.html"
     },
     "2024": {
@@ -53157,11 +53225,28 @@
        "to_gained": 4,
        "third_conv": 4,
        "third_att": 10
+      },
+      {
+       "event": "401869546",
+       "date": "2026-12-04",
+       "opp": "Louisiana Tech",
+       "opp_id": "2348",
+       "site": "H",
+       "pf": 41,
+       "pa": 17,
+       "result": "W 41-17",
+       "total_yds": 518,
+       "rush_yds": 180,
+       "pass_yds": 338,
+       "to_lost": 1,
+       "to_gained": 2,
+       "third_conv": 6,
+       "third_att": 13
       }
      ],
      "complete": false,
-     "retrieved_at": "2026-11-29T14:32+00:00",
-     "check": "cfbstats season totals matched through 2026-11-28, except passing yards 3,292 in ESPN box scores vs 3,298 on cfbstats; total yards 4,940 in ESPN box scores vs 4,946 on cfbstats",
+     "retrieved_at": "2026-12-05T05:55+00:00",
+     "check": "not cross-checked yet: cfbstats is through 2026-11-28, ESPN's latest game is 2026-12-04",
      "cfbstats_url": "https://cfbstats.com/2026/team/253/index.html"
     },
     "2024": {
@@ -70979,11 +71064,28 @@
        "to_gained": 1,
        "third_conv": 7,
        "third_att": 11
+      },
+      {
+       "event": "401869535",
+       "date": "2026-12-04",
+       "opp": "Jacksonville State",
+       "opp_id": "55",
+       "site": "H",
+       "pf": 17,
+       "pa": 20,
+       "result": "L 17-20",
+       "total_yds": 273,
+       "rush_yds": 161,
+       "pass_yds": 112,
+       "to_lost": 0,
+       "to_gained": 1,
+       "third_conv": 4,
+       "third_att": 9
       }
      ],
      "complete": false,
-     "retrieved_at": "2026-11-29T14:33+00:00",
-     "check": "cfbstats season totals matched through 2026-11-28",
+     "retrieved_at": "2026-12-05T05:55+00:00",
+     "check": "not cross-checked yet: cfbstats is through 2026-11-28, ESPN's latest game is 2026-12-04",
      "cfbstats_url": "https://cfbstats.com/2026/team/355/index.html"
     },
     "2025": {
@@ -71620,11 +71722,28 @@
        "to_gained": 1,
        "third_conv": 4,
        "third_att": 13
+      },
+      {
+       "event": "401869546",
+       "date": "2026-12-04",
+       "opp": "Georgia Southern",
+       "opp_id": "290",
+       "site": "A",
+       "pf": 17,
+       "pa": 41,
+       "result": "L 17-41",
+       "total_yds": 354,
+       "rush_yds": 88,
+       "pass_yds": 266,
+       "to_lost": 2,
+       "to_gained": 1,
+       "third_conv": 4,
+       "third_att": 12
       }
      ],
      "complete": false,
-     "retrieved_at": "2026-11-29T14:33+00:00",
-     "check": "cfbstats season totals matched through 2026-11-28, except rushing yards 1,672 in ESPN box scores vs 1,671 on cfbstats; total yards 4,736 in ESPN box scores vs 4,735 on cfbstats",
+     "retrieved_at": "2026-12-05T05:55+00:00",
+     "check": "not cross-checked yet: cfbstats is through 2026-11-28, ESPN's latest game is 2026-12-04",
      "cfbstats_url": "https://cfbstats.com/2026/team/366/index.html"
     },
     "2025": {
@@ -83878,11 +83997,28 @@
        "to_gained": 2,
        "third_conv": 3,
        "third_att": 8
+      },
+      {
+       "event": "401869533",
+       "date": "2026-12-04",
+       "opp": "Utah",
+       "opp_id": "254",
+       "site": "N",
+       "pf": 33,
+       "pa": 34,
+       "result": "L 33-34",
+       "total_yds": 345,
+       "rush_yds": 139,
+       "pass_yds": 206,
+       "to_lost": 0,
+       "to_gained": 1,
+       "third_conv": 7,
+       "third_att": 18
       }
      ],
      "complete": false,
-     "retrieved_at": "2026-11-28T02:19+00:00",
-     "check": "cfbstats season totals matched through 2026-11-26",
+     "retrieved_at": "2026-12-05T05:55+00:00",
+     "check": "not cross-checked yet: cfbstats is through 2026-11-28, ESPN's latest game is 2026-12-04",
      "cfbstats_url": "https://cfbstats.com/2026/team/700/index.html"
     },
     "2025": {
@@ -87760,6 +87896,6 @@
    }
   ],
   "source_url": "https://www.espn.com/college-football/rankings",
-  "retrieved_at": "2026-12-03T20:45+00:00"
+  "retrieved_at": "2026-12-05T05:54+00:00"
  }
 }
