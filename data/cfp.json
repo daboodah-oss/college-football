@@ -2838,6 +2838,872 @@
    ],
    "model": "v2",
    "stored_at": "2026-12-03T16:56+00:00"
+  },
+  {
+   "season": 2026,
+   "week": "Week 15",
+   "date": "2026-12-06",
+   "through": "2026-12-05",
+   "committee": [
+    "61",
+    "254",
+    "87",
+    "154",
+    "251",
+    "2633",
+    "2390",
+    "252",
+    "84",
+    "2641",
+    "2294",
+    "30",
+    "333",
+    "201",
+    "26",
+    "12",
+    "2483",
+    "248",
+    "57",
+    "194",
+    "145",
+    "264",
+    "2",
+    "96",
+    "275"
+   ],
+   "ours": [
+    "61",
+    "251",
+    "87",
+    "254",
+    "154",
+    "2633",
+    "84",
+    "2390",
+    "333",
+    "2294",
+    "2641",
+    "30",
+    "2483",
+    "145",
+    "194",
+    "252",
+    "99",
+    "201",
+    "57",
+    "26",
+    "248",
+    "96",
+    "2",
+    "68",
+    "167"
+   ],
+   "lines": {
+    "61": {
+     "record": "12-1",
+     "sos_rank": 20,
+     "best_win": {
+      "id": "251",
+      "name": "Texas",
+      "record": "10-3"
+     },
+     "worst_loss": {
+      "id": "2",
+      "name": "Auburn",
+      "record": "8-4"
+     },
+     "quality_wins": 6,
+     "top25_wins": 4,
+     "score": 99.6,
+     "srs": 25.75,
+     "srs_rank": 1,
+     "dated": 27.94,
+     "wab": 2.84,
+     "wab_rank": 2
+    },
+    "254": {
+     "record": "13-0",
+     "sos_rank": 36,
+     "best_win": {
+      "id": "2641",
+      "name": "Texas Tech",
+      "record": "11-2"
+     },
+     "worst_loss": null,
+     "quality_wins": 4,
+     "top25_wins": 4,
+     "score": 97.01,
+     "srs": 18.33,
+     "srs_rank": 5,
+     "dated": 16.92,
+     "wab": 3.15,
+     "wab_rank": 1
+    },
+    "87": {
+     "record": "11-1",
+     "sos_rank": 42,
+     "best_win": {
+      "id": "2390",
+      "name": "Miami",
+      "record": "11-2"
+     },
+     "worst_loss": {
+      "id": "252",
+      "name": "BYU",
+      "record": "10-2"
+     },
+     "quality_wins": 4,
+     "top25_wins": 2,
+     "score": 97.32,
+     "srs": 22.19,
+     "srs_rank": 2,
+     "dated": 22.59,
+     "wab": 1.65,
+     "wab_rank": 5
+    },
+    "154": {
+     "record": "12-1",
+     "sos_rank": 63,
+     "best_win": {
+      "id": "2390",
+      "name": "Miami",
+      "record": "11-2"
+     },
+     "worst_loss": {
+      "id": "2390",
+      "name": "Miami",
+      "record": "11-2"
+     },
+     "quality_wins": 6,
+     "top25_wins": 2,
+     "score": 96.37,
+     "srs": 17.72,
+     "srs_rank": 8,
+     "dated": 17.09,
+     "wab": 1.85,
+     "wab_rank": 4
+    },
+    "251": {
+     "record": "10-3",
+     "sos_rank": 1,
+     "best_win": {
+      "id": "2633",
+      "name": "Tennessee",
+      "record": "10-2"
+     },
+     "worst_loss": {
+      "id": "57",
+      "name": "Florida",
+      "record": "8-4"
+     },
+     "quality_wins": 7,
+     "top25_wins": 5,
+     "score": 98.54,
+     "srs": 19.1,
+     "srs_rank": 3,
+     "dated": 19.51,
+     "wab": 2.17,
+     "wab_rank": 3
+    },
+    "2633": {
+     "record": "10-2",
+     "sos_rank": 25,
+     "best_win": {
+      "id": "333",
+      "name": "Alabama",
+      "record": "9-3"
+     },
+     "worst_loss": {
+      "id": "2579",
+      "name": "South Carolina",
+      "record": "6-6"
+     },
+     "quality_wins": 4,
+     "top25_wins": 2,
+     "score": 94.53,
+     "srs": 18.32,
+     "srs_rank": 6,
+     "dated": 21.04,
+     "wab": 1.53,
+     "wab_rank": 6
+    },
+    "2390": {
+     "record": "11-2",
+     "sos_rank": 38,
+     "best_win": {
+      "id": "154",
+      "name": "Wake Forest",
+      "record": "12-1"
+     },
+     "worst_loss": {
+      "id": "154",
+      "name": "Wake Forest",
+      "record": "12-1"
+     },
+     "quality_wins": 4,
+     "top25_wins": 1,
+     "score": 94.16,
+     "srs": 17.88,
+     "srs_rank": 7,
+     "dated": 19.1,
+     "wab": 1.24,
+     "wab_rank": 8
+    },
+    "252": {
+     "record": "10-2",
+     "sos_rank": 29,
+     "best_win": {
+      "id": "87",
+      "name": "Notre Dame",
+      "record": "11-1"
+     },
+     "worst_loss": {
+      "id": "2116",
+      "name": "UCF",
+      "record": "6-6"
+     },
+     "quality_wins": 2,
+     "top25_wins": 2,
+     "score": 87.97,
+     "srs": 13.49,
+     "srs_rank": 15,
+     "dated": 15.29,
+     "wab": 1.33,
+     "wab_rank": 7
+    },
+    "84": {
+     "record": "11-2",
+     "sos_rank": 49,
+     "best_win": {
+      "id": "30",
+      "name": "USC",
+      "record": "9-3"
+     },
+     "worst_loss": {
+      "id": "264",
+      "name": "Washington",
+      "record": "8-4"
+     },
+     "quality_wins": 5,
+     "top25_wins": 4,
+     "score": 94.51,
+     "srs": 15.14,
+     "srs_rank": 11,
+     "dated": 15.03,
+     "wab": 1.21,
+     "wab_rank": 9
+    },
+    "2641": {
+     "record": "11-2",
+     "sos_rank": 43,
+     "best_win": {
+      "id": "12",
+      "name": "Arizona",
+      "record": "9-3"
+     },
+     "worst_loss": {
+      "id": "2132",
+      "name": "Cincinnati",
+      "record": "6-6"
+     },
+     "quality_wins": 4,
+     "top25_wins": 2,
+     "score": 91.68,
+     "srs": 14.93,
+     "srs_rank": 12,
+     "dated": 15.79,
+     "wab": 1.16,
+     "wab_rank": 10
+    },
+    "2294": {
+     "record": "10-2",
+     "sos_rank": 54,
+     "best_win": {
+      "id": "275",
+      "name": "Wisconsin",
+      "record": "8-4"
+     },
+     "worst_loss": {
+      "id": "135",
+      "name": "Minnesota",
+      "record": "6-6"
+     },
+     "quality_wins": 4,
+     "top25_wins": 3,
+     "score": 91.72,
+     "srs": 14.46,
+     "srs_rank": 14,
+     "dated": 15.82,
+     "wab": 0.8,
+     "wab_rank": 11
+    },
+    "30": {
+     "record": "9-3",
+     "sos_rank": 17,
+     "best_win": {
+      "id": "194",
+      "name": "Ohio State",
+      "record": "8-4"
+     },
+     "worst_loss": {
+      "id": "275",
+      "name": "Wisconsin",
+      "record": "8-4"
+     },
+     "quality_wins": 5,
+     "top25_wins": 2,
+     "score": 90.55,
+     "srs": 12.14,
+     "srs_rank": 19,
+     "dated": 10.8,
+     "wab": 0.35,
+     "wab_rank": 13
+    },
+    "333": {
+     "record": "9-3",
+     "sos_rank": 19,
+     "best_win": {
+      "id": "99",
+      "name": "LSU",
+      "record": "7-5"
+     },
+     "worst_loss": {
+      "id": "2",
+      "name": "Auburn",
+      "record": "8-4"
+     },
+     "quality_wins": 3,
+     "top25_wins": 1,
+     "score": 91.97,
+     "srs": 18.78,
+     "srs_rank": 4,
+     "dated": 19.43,
+     "wab": 0.58,
+     "wab_rank": 12
+    },
+    "201": {
+     "record": "8-4",
+     "sos_rank": 3,
+     "best_win": {
+      "id": "251",
+      "name": "Texas",
+      "record": "10-3"
+     },
+     "worst_loss": {
+      "id": "130",
+      "name": "Michigan",
+      "record": "6-6"
+     },
+     "quality_wins": 5,
+     "top25_wins": 3,
+     "score": 86.41,
+     "srs": 9.59,
+     "srs_rank": 27,
+     "dated": 10.03,
+     "wab": 0.01,
+     "wab_rank": 17
+    },
+    "26": {
+     "record": "10-3",
+     "sos_rank": 47,
+     "best_win": {
+      "id": "2483",
+      "name": "Oregon",
+      "record": "8-4"
+     },
+     "worst_loss": {
+      "id": "130",
+      "name": "Michigan",
+      "record": "6-6"
+     },
+     "quality_wins": 2,
+     "top25_wins": 2,
+     "score": 83.8,
+     "srs": 11.04,
+     "srs_rank": 20,
+     "dated": 12.22,
+     "wab": -0.1,
+     "wab_rank": 21
+    },
+    "12": {
+     "record": "9-3",
+     "sos_rank": 64,
+     "best_win": {
+      "id": "2628",
+      "name": "TCU",
+      "record": "5-7"
+     },
+     "worst_loss": {
+      "id": "252",
+      "name": "BYU",
+      "record": "10-2"
+     },
+     "quality_wins": 0,
+     "top25_wins": 0,
+     "score": 73.98,
+     "srs": 12.23,
+     "srs_rank": 18,
+     "dated": 12.95,
+     "wab": -0.37,
+     "wab_rank": 25
+    },
+    "2483": {
+     "record": "8-4",
+     "sos_rank": 13,
+     "best_win": {
+      "id": "194",
+      "name": "Ohio State",
+      "record": "8-4"
+     },
+     "worst_loss": {
+      "id": "356",
+      "name": "Illinois",
+      "record": "6-6"
+     },
+     "quality_wins": 5,
+     "top25_wins": 4,
+     "score": 89.96,
+     "srs": 13.35,
+     "srs_rank": 16,
+     "dated": 14.07,
+     "wab": -0.36,
+     "wab_rank": 24
+    },
+    "248": {
+     "record": "9-3",
+     "sos_rank": 32,
+     "best_win": {
+      "id": "239",
+      "name": "Baylor",
+      "record": "6-6"
+     },
+     "worst_loss": {
+      "id": "38",
+      "name": "Colorado",
+      "record": "5-7"
+     },
+     "quality_wins": 3,
+     "top25_wins": 0,
+     "score": 82.79,
+     "srs": 10.11,
+     "srs_rank": 23,
+     "dated": 9.76,
+     "wab": -0.01,
+     "wab_rank": 19
+    },
+    "57": {
+     "record": "8-4",
+     "sos_rank": 5,
+     "best_win": {
+      "id": "251",
+      "name": "Texas",
+      "record": "10-3"
+     },
+     "worst_loss": {
+      "id": "2579",
+      "name": "South Carolina",
+      "record": "6-6"
+     },
+     "quality_wins": 5,
+     "top25_wins": 2,
+     "score": 85.91,
+     "srs": 9.47,
+     "srs_rank": 29,
+     "dated": 9.84,
+     "wab": -0.07,
+     "wab_rank": 20
+    },
+    "194": {
+     "record": "8-4",
+     "sos_rank": 14,
+     "best_win": {
+      "id": "84",
+      "name": "Indiana",
+      "record": "11-2"
+     },
+     "worst_loss": {
+      "id": "158",
+      "name": "Nebraska",
+      "record": "7-5"
+     },
+     "quality_wins": 3,
+     "top25_wins": 3,
+     "score": 89.38,
+     "srs": 16.42,
+     "srs_rank": 10,
+     "dated": 15.74,
+     "wab": -0.31,
+     "wab_rank": 23
+    },
+    "145": {
+     "record": "8-4",
+     "sos_rank": 11,
+     "best_win": {
+      "id": "99",
+      "name": "LSU",
+      "record": "7-5"
+     },
+     "worst_loss": {
+      "id": "57",
+      "name": "Florida",
+      "record": "8-4"
+     },
+     "quality_wins": 4,
+     "top25_wins": 3,
+     "score": 89.89,
+     "srs": 14.57,
+     "srs_rank": 13,
+     "dated": 14.67,
+     "wab": 0.19,
+     "wab_rank": 14
+    },
+    "264": {
+     "record": "8-4",
+     "sos_rank": 39,
+     "best_win": {
+      "id": "84",
+      "name": "Indiana",
+      "record": "11-2"
+     },
+     "worst_loss": {
+      "id": "135",
+      "name": "Minnesota",
+      "record": "6-6"
+     },
+     "quality_wins": 3,
+     "top25_wins": 3,
+     "score": 78.76,
+     "srs": 6.71,
+     "srs_rank": 37,
+     "dated": 6.67,
+     "wab": -0.98,
+     "wab_rank": 27
+    },
+    "2": {
+     "record": "8-4",
+     "sos_rank": 6,
+     "best_win": {
+      "id": "61",
+      "name": "Georgia",
+      "record": "12-1"
+     },
+     "worst_loss": {
+      "id": "57",
+      "name": "Florida",
+      "record": "8-4"
+     },
+     "quality_wins": 2,
+     "top25_wins": 2,
+     "score": 82.54,
+     "srs": 9.67,
+     "srs_rank": 26,
+     "dated": 10.07,
+     "wab": 0.16,
+     "wab_rank": 15
+    },
+    "96": {
+     "record": "8-4",
+     "sos_rank": 8,
+     "best_win": {
+      "id": "99",
+      "name": "LSU",
+      "record": "7-5"
+     },
+     "worst_loss": {
+      "id": "57",
+      "name": "Florida",
+      "record": "8-4"
+     },
+     "quality_wins": 4,
+     "top25_wins": 2,
+     "score": 82.63,
+     "srs": 7.24,
+     "srs_rank": 34,
+     "dated": 8.39,
+     "wab": -0.01,
+     "wab_rank": 18
+    },
+    "275": {
+     "record": "8-4",
+     "sos_rank": 53,
+     "best_win": {
+      "id": "30",
+      "name": "USC",
+      "record": "9-3"
+     },
+     "worst_loss": {
+      "id": "120",
+      "name": "Maryland",
+      "record": "4-8"
+     },
+     "quality_wins": 2,
+     "top25_wins": 1,
+     "score": 79.2,
+     "srs": 10.22,
+     "srs_rank": 21,
+     "dated": 12.1,
+     "wab": -1.25,
+     "wab_rank": 32
+    },
+    "99": {
+     "record": "7-5",
+     "sos_rank": 7,
+     "best_win": {
+      "id": "2",
+      "name": "Auburn",
+      "record": "8-4"
+     },
+     "worst_loss": {
+      "id": "96",
+      "name": "Kentucky",
+      "record": "8-4"
+     },
+     "quality_wins": 3,
+     "top25_wins": 0,
+     "score": 87.24,
+     "srs": 17.18,
+     "srs_rank": 9,
+     "dated": 19.06,
+     "wab": -1.08,
+     "wab_rank": 28
+    },
+    "68": {
+     "record": "11-2",
+     "sos_rank": 81,
+     "best_win": {
+      "id": "204",
+      "name": "Oregon State",
+      "record": "7-5"
+     },
+     "worst_loss": {
+      "id": "21",
+      "name": "San Diego State",
+      "record": "6-7"
+     },
+     "quality_wins": 4,
+     "top25_wins": 0,
+     "score": 81.02,
+     "srs": 8.75,
+     "srs_rank": 31,
+     "dated": 8.23,
+     "wab": -0.22,
+     "wab_rank": 22
+    },
+    "167": {
+     "record": "11-2",
+     "sos_rank": 109,
+     "best_win": {
+      "id": "2449",
+      "name": "North Dakota State",
+      "record": "10-3"
+     },
+     "worst_loss": {
+      "id": "2439",
+      "name": "UNLV",
+      "record": "8-4"
+     },
+     "quality_wins": 4,
+     "top25_wins": 0,
+     "score": 80.78,
+     "srs": 6.72,
+     "srs_rank": 36,
+     "dated": 7.61,
+     "wab": -0.7,
+     "wab_rank": 26
+    },
+    "2636": {
+     "record": "11-2",
+     "sos_rank": 75,
+     "best_win": {
+      "id": "326",
+      "name": "Texas State",
+      "record": "7-5"
+     },
+     "worst_loss": {
+      "id": "2226",
+      "name": "Florida Atlantic",
+      "record": "8-4"
+     },
+     "quality_wins": 5,
+     "top25_wins": 0,
+     "score": 77.45,
+     "srs": 2.23,
+     "srs_rank": 56,
+     "dated": 4.5,
+     "wab": 0.02,
+     "wab_rank": 16
+    },
+    "97": {
+     "record": "8-4",
+     "sos_rank": 55,
+     "best_win": {
+      "id": "153",
+      "name": "North Carolina",
+      "record": "6-6"
+     },
+     "worst_loss": {
+      "id": "152",
+      "name": "NC State",
+      "record": "5-7"
+     },
+     "quality_wins": 2,
+     "top25_wins": 0,
+     "score": 78.96,
+     "srs": 13.11,
+     "srs_rank": 17,
+     "dated": 13.71,
+     "wab": -1.41,
+     "wab_rank": 35
+    },
+    "158": {
+     "record": "7-5",
+     "sos_rank": 52,
+     "best_win": {
+      "id": "194",
+      "name": "Ohio State",
+      "record": "8-4"
+     },
+     "worst_loss": {
+      "id": "356",
+      "name": "Illinois",
+      "record": "6-6"
+     },
+     "quality_wins": 2,
+     "top25_wins": 1,
+     "score": 74.34,
+     "srs": 10.22,
+     "srs_rank": 22,
+     "dated": 10.03,
+     "wab": -2.09,
+     "wab_rank": 42
+    },
+    "142": {
+     "record": "7-5",
+     "sos_rank": 15,
+     "best_win": {
+      "id": "57",
+      "name": "Florida",
+      "record": "8-4"
+     },
+     "worst_loss": {
+      "id": "344",
+      "name": "Mississippi State",
+      "record": "5-7"
+     },
+     "quality_wins": 2,
+     "top25_wins": 0,
+     "score": 76.0,
+     "srs": 9.94,
+     "srs_rank": 24,
+     "dated": 11.83,
+     "wab": -1.24,
+     "wab_rank": 31
+    },
+    "77": {
+     "record": "7-5",
+     "sos_rank": 50,
+     "best_win": {
+      "id": "213",
+      "name": "Penn State",
+      "record": "7-5"
+     },
+     "worst_loss": {
+      "id": "135",
+      "name": "Minnesota",
+      "record": "6-6"
+     },
+     "quality_wins": 1,
+     "top25_wins": 0,
+     "score": 69.01,
+     "srs": 9.67,
+     "srs_rank": 25,
+     "dated": 10.16,
+     "wab": -2.09,
+     "wab_rank": 41
+    }
+   },
+   "metrics": {
+    "overlap25": 22,
+    "overlap12": 11,
+    "avg_delta": 2.41,
+    "exact": 6,
+    "agreement": 90
+   },
+   "weights": {
+    "srs": 0.25,
+    "dated": 0.2,
+    "colley": 0.3,
+    "resume": 0.25
+   },
+   "wab": [
+    "254",
+    "61",
+    "251",
+    "154",
+    "87",
+    "2633",
+    "252",
+    "2390",
+    "84",
+    "2641",
+    "2294",
+    "333",
+    "30",
+    "145",
+    "2",
+    "2636",
+    "201",
+    "96",
+    "248",
+    "57",
+    "26",
+    "68",
+    "194",
+    "2483",
+    "12"
+   ],
+   "wab_bubble": {
+    "rating": 14.75,
+    "team12": "Texas Tech",
+    "team13": "Ole Miss",
+    "sigma": 13.5
+   },
+   "wab_metrics": {
+    "overlap25": 23,
+    "overlap12": 11,
+    "avg_delta": 2.65,
+    "exact": 5,
+    "agreement": 92
+   },
+   "srs_top25": [
+    "61",
+    "87",
+    "251",
+    "333",
+    "254",
+    "2633",
+    "2390",
+    "154",
+    "99",
+    "194",
+    "84",
+    "2641",
+    "145",
+    "2294",
+    "252",
+    "2483",
+    "97",
+    "12",
+    "30",
+    "26",
+    "275",
+    "158",
+    "248",
+    "142",
+    "77"
+   ],
+   "model": "v2",
+   "stored_at": "2026-12-06T22:08+00:00"
   }
  ]
 }

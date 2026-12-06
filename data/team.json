@@ -6584,8 +6584,8 @@
       }
      ],
      "complete": false,
-     "retrieved_at": "2026-12-06T05:43+00:00",
-     "check": "not cross-checked yet: cfbstats is through 2026-12-04, ESPN's latest game is 2026-12-05",
+     "retrieved_at": "2026-12-06T22:05+00:00",
+     "check": "cfbstats season totals matched through 2026-12-05",
      "cfbstats_url": "https://cfbstats.com/2026/team/110/index.html"
     },
     "2025": {
@@ -13729,8 +13729,8 @@
       }
      ],
      "complete": false,
-     "retrieved_at": "2026-12-06T01:19+00:00",
-     "check": "not cross-checked yet: cfbstats is through 2026-12-04, ESPN's latest game is 2026-12-05",
+     "retrieved_at": "2026-12-06T22:05+00:00",
+     "check": "cfbstats season totals matched through 2026-12-05",
      "cfbstats_url": "https://cfbstats.com/2026/team/257/index.html"
     },
     "2024": {
@@ -16960,8 +16960,8 @@
       }
      ],
      "complete": false,
-     "retrieved_at": "2026-12-06T05:42+00:00",
-     "check": "not cross-checked yet: cfbstats is through 2026-12-04, ESPN's latest game is 2026-12-05",
+     "retrieved_at": "2026-12-06T22:05+00:00",
+     "check": "cfbstats season totals matched through 2026-12-05",
      "cfbstats_url": "https://cfbstats.com/2026/team/306/index.html"
     },
     "2024": {
@@ -28652,8 +28652,8 @@
       }
      ],
      "complete": false,
-     "retrieved_at": "2026-12-06T01:19+00:00",
-     "check": "not cross-checked yet: cfbstats is through 2026-12-04, ESPN's latest game is 2026-12-05",
+     "retrieved_at": "2026-12-06T22:05+00:00",
+     "check": "cfbstats season totals matched through 2026-12-05",
      "cfbstats_url": "https://cfbstats.com/2026/team/749/index.html"
     },
     "2025": {
@@ -44767,8 +44767,8 @@
       }
      ],
      "complete": false,
-     "retrieved_at": "2026-12-06T05:42+00:00",
-     "check": "not cross-checked yet: cfbstats is through 2026-12-04, ESPN's latest game is 2026-12-05",
+     "retrieved_at": "2026-12-06T22:05+00:00",
+     "check": "cfbstats season totals matched through 2026-12-05, except rushing yards 2,574 in ESPN box scores vs 2,567 on cfbstats; total yards 6,321 in ESPN box scores vs 6,314 on cfbstats; turnovers lost 15 in ESPN box scores vs 14 on cfbstats",
      "cfbstats_url": "https://cfbstats.com/2026/team/497/index.html"
     },
     "2025": {
@@ -45476,8 +45476,8 @@
       }
      ],
      "complete": false,
-     "retrieved_at": "2026-12-06T01:19+00:00",
-     "check": "not cross-checked yet: cfbstats is through 2026-12-04, ESPN's latest game is 2026-12-05",
+     "retrieved_at": "2026-12-06T22:05+00:00",
+     "check": "cfbstats season totals matched through 2026-12-05, except rushing yards 1,590 in ESPN box scores vs 1,596 on cfbstats; total yards 4,520 in ESPN box scores vs 4,526 on cfbstats",
      "cfbstats_url": "https://cfbstats.com/2026/team/703/index.html"
     },
     "2025": {
@@ -64045,8 +64045,8 @@
       }
      ],
      "complete": false,
-     "retrieved_at": "2026-12-06T01:18+00:00",
-     "check": "not cross-checked yet: cfbstats is through 2026-12-04, ESPN's latest game is 2026-12-05",
+     "retrieved_at": "2026-12-06T22:05+00:00",
+     "check": "cfbstats season totals matched through 2026-12-05",
      "cfbstats_url": "https://cfbstats.com/2026/team/86/index.html"
     }
    }
@@ -72341,8 +72341,8 @@
       }
      ],
      "complete": false,
-     "retrieved_at": "2026-12-06T01:19+00:00",
-     "check": "not cross-checked yet: cfbstats is through 2026-12-04, ESPN's latest game is 2026-12-05",
+     "retrieved_at": "2026-12-06T22:05+00:00",
+     "check": "cfbstats season totals matched through 2026-12-05, except passing yards 4,211 in ESPN box scores vs 4,204 on cfbstats; total yards 6,467 in ESPN box scores vs 6,460 on cfbstats",
      "cfbstats_url": "https://cfbstats.com/2026/team/415/index.html"
     },
     "2025": {
@@ -83100,8 +83100,8 @@
       }
      ],
      "complete": false,
-     "retrieved_at": "2026-12-06T05:43+00:00",
-     "check": "not cross-checked yet: cfbstats is through 2026-12-04, ESPN's latest game is 2026-12-05",
+     "retrieved_at": "2026-12-06T22:05+00:00",
+     "check": "cfbstats season totals matched through 2026-12-05",
      "cfbstats_url": "https://cfbstats.com/2026/team/706/index.html"
     },
     "2025": {
@@ -84913,8 +84913,8 @@
       }
      ],
      "complete": false,
-     "retrieved_at": "2026-12-06T01:19+00:00",
-     "check": "not cross-checked yet: cfbstats is through 2026-12-04, ESPN's latest game is 2026-12-05",
+     "retrieved_at": "2026-12-06T22:05+00:00",
+     "check": "cfbstats season totals matched through 2026-12-05, except rushing yards 2,444 in ESPN box scores vs 2,440 on cfbstats; total yards 5,658 in ESPN box scores vs 5,654 on cfbstats",
      "cfbstats_url": "https://cfbstats.com/2026/team/709/index.html"
     },
     "2025": {
@@ -87868,9 +87868,9 @@
  },
  "ap": {
   "poll": "AP Top 25",
-  "week": "Week 14",
-  "headline": "2026 NCAA Football Rankings - AP Poll Week 14",
-  "date": "2026-11-29",
+  "week": "Week 15",
+  "headline": "2026 NCAA Football Rankings - AP Poll Week 15",
+  "date": "2026-12-06",
   "season": 2026,
   "top": [
    {
@@ -87879,8 +87879,8 @@
     "name": "Georgia",
     "nickname": "Bulldogs",
     "abbr": "UGA",
-    "record": "11-1",
-    "first_place": 58
+    "record": "12-1",
+    "first_place": 57
    },
    {
     "rank": 2,
@@ -87888,8 +87888,8 @@
     "name": "Utah",
     "nickname": "Utes",
     "abbr": "UTAH",
-    "record": "12-0",
-    "first_place": 12
+    "record": "13-0",
+    "first_place": 9
    },
    {
     "rank": 3,
@@ -87902,11 +87902,11 @@
    },
    {
     "rank": 4,
-    "team_id": "2390",
-    "name": "Miami",
-    "nickname": "Hurricanes",
-    "abbr": "MIA",
-    "record": "11-1",
+    "team_id": "154",
+    "name": "Wake Forest",
+    "nickname": "Demon Deacons",
+    "abbr": "WAKE",
+    "record": "12-1",
     "first_place": 0
    },
    {
@@ -87915,11 +87915,20 @@
     "name": "Texas",
     "nickname": "Longhorns",
     "abbr": "TEX",
-    "record": "10-2",
+    "record": "10-3",
     "first_place": 0
    },
    {
     "rank": 6,
+    "team_id": "2390",
+    "name": "Miami",
+    "nickname": "Hurricanes",
+    "abbr": "MIA",
+    "record": "11-2",
+    "first_place": 0
+   },
+   {
+    "rank": 7,
     "team_id": "2633",
     "name": "Tennessee",
     "nickname": "Volunteers",
@@ -87928,38 +87937,29 @@
     "first_place": 0
    },
    {
-    "rank": 7,
-    "team_id": "154",
-    "name": "Wake Forest",
-    "nickname": "Demon Deacons",
-    "abbr": "WAKE",
-    "record": "11-1",
-    "first_place": 0
-   },
-   {
     "rank": 8,
-    "team_id": "2641",
-    "name": "Texas Tech",
-    "nickname": "Red Raiders",
-    "abbr": "TTU",
-    "record": "11-1",
-    "first_place": 0
-   },
-   {
-    "rank": 9,
-    "team_id": "252",
-    "name": "BYU",
-    "nickname": "Cougars",
-    "abbr": "BYU",
-    "record": "10-2",
-    "first_place": 0
-   },
-   {
-    "rank": 10,
     "team_id": "84",
     "name": "Indiana",
     "nickname": "Hoosiers",
     "abbr": "IU",
+    "record": "11-2",
+    "first_place": 0
+   },
+   {
+    "rank": 9,
+    "team_id": "2641",
+    "name": "Texas Tech",
+    "nickname": "Red Raiders",
+    "abbr": "TTU",
+    "record": "11-2",
+    "first_place": 0
+   },
+   {
+    "rank": 10,
+    "team_id": "252",
+    "name": "BYU",
+    "nickname": "Cougars",
+    "abbr": "BYU",
     "record": "10-2",
     "first_place": 0
    },
@@ -88005,7 +88005,7 @@
     "name": "UCLA",
     "nickname": "Bruins",
     "abbr": "UCLA",
-    "record": "10-2",
+    "record": "10-3",
     "first_place": 0
    },
    {
@@ -88046,15 +88046,6 @@
    },
    {
     "rank": 20,
-    "team_id": "194",
-    "name": "Ohio State",
-    "nickname": "Buckeyes",
-    "abbr": "OSU",
-    "record": "8-4",
-    "first_place": 0
-   },
-   {
-    "rank": 21,
     "team_id": "2483",
     "name": "Oregon",
     "nickname": "Ducks",
@@ -88063,21 +88054,30 @@
     "first_place": 0
    },
    {
-    "rank": 22,
-    "team_id": "2335",
-    "name": "Liberty",
-    "nickname": "Flames",
-    "abbr": "LIB",
-    "record": "11-1",
-    "first_place": 0
-   },
-   {
-    "rank": 23,
+    "rank": 21,
     "team_id": "68",
     "name": "Boise State",
     "nickname": "Broncos",
     "abbr": "BOIS",
-    "record": "10-2",
+    "record": "11-2",
+    "first_place": 0
+   },
+   {
+    "rank": 22,
+    "team_id": "194",
+    "name": "Ohio State",
+    "nickname": "Buckeyes",
+    "abbr": "OSU",
+    "record": "8-4",
+    "first_place": 0
+   },
+   {
+    "rank": 23,
+    "team_id": "2",
+    "name": "Auburn",
+    "nickname": "Tigers",
+    "abbr": "AUB",
+    "record": "8-4",
     "first_place": 0
    },
    {
@@ -88091,15 +88091,15 @@
    },
    {
     "rank": 25,
-    "team_id": "2",
-    "name": "Auburn",
-    "nickname": "Tigers",
-    "abbr": "AUB",
-    "record": "8-4",
+    "team_id": "167",
+    "name": "New Mexico",
+    "nickname": "Lobos",
+    "abbr": "UNM",
+    "record": "11-2",
     "first_place": 0
    }
   ],
   "source_url": "https://www.espn.com/college-football/rankings",
-  "retrieved_at": "2026-12-06T05:42+00:00"
+  "retrieved_at": "2026-12-06T22:04+00:00"
  }
 }
