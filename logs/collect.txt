@@ -12,7 +12,8 @@ REFUSED: team-season Arizona State 2026: ESPN box scores disagree with cfbstats 
 [team] Arizona State 2026 REFUSED by validator
 [team] Arkansas 2026: no new games; still matches cfbstats
 [team] Arkansas State 2026: no new games; still matches cfbstats
-[team] Army 2026: no new games; still matches cfbstats
+STORED team Army 2026: 12 games
+[team] Army 2026: 12 games; matches cfbstats through 2026-12-12
 [team] Auburn 2026: no new games; still matches cfbstats
 [team] BYU 2026: no new games; still matches cfbstats
 [team] Ball State 2026: no new games; still matches cfbstats
@@ -82,7 +83,7 @@ REFUSED: team-season Florida International 2026: ESPN box scores disagree with c
 REFUSED: team-season Missouri State 2026: ESPN box scores disagree with cfbstats season totals {'rush_yds': (1487, 1478)} (ESPN, cfbstats)
 [team] Missouri State 2026 REFUSED by validator
 [team] NC State 2026: no new games; still matches cfbstats
-REFUSED: team-season Navy 2026: ESPN box scores disagree with cfbstats season totals {'pass_yds': (1270, 1247)} (ESPN, cfbstats)
+REFUSED: team-season Navy 2026: ESPN box scores disagree with cfbstats season totals {'pass_yds': (1443, 1420)} (ESPN, cfbstats)
 [team] Navy 2026 REFUSED by validator
 [team] Nebraska 2026: no new games; still matches cfbstats
 [team] Nevada 2026: no new games; still matches cfbstats
@@ -187,12 +188,12 @@ REFUSED: team-season UTSA 2024: ESPN box scores disagree with cfbstats season to
 REFUSED: team-season West Virginia 2024: ESPN box scores disagree with cfbstats season totals {'rush_yds': (2536, 2518)} (ESPN, cfbstats)
 [team] West Virginia 2024 REFUSED by validator
 [team] 2024: 134 registry teams; 124 sealed, 0 collected, 10 refused by the validator, 0 failed
-[natref] 2026 qb: 44 players stored (0 game logs fetched, 44 unchanged)
-STORED natref 2026 qb: 44 players through 2026-12-05
-[natref] 2026 rb: 46 players stored (0 game logs fetched, 46 unchanged)
-STORED natref 2026 rb: 46 players through 2026-12-05
+[natref] 2026 qb: 44 players stored (2 game logs fetched, 42 unchanged)
+STORED natref 2026 qb: 44 players through 2026-12-12
+[natref] 2026 rb: 46 players stored (1 game logs fetched, 45 unchanged)
+STORED natref 2026 rb: 46 players through 2026-12-12
 [natref] 2026 wr: 54 players stored (0 game logs fetched, 54 unchanged)
-STORED natref 2026 wr: 54 players through 2026-12-05
+STORED natref 2026 wr: 54 players through 2026-12-12
 [natref] 2025 qb: sealed (45 players)
 [natref] 2025 rb: sealed (51 players)
 [natref] 2025 wr: sealed (54 players)

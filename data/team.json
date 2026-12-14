@@ -59207,11 +59207,28 @@
        "to_gained": 2,
        "third_conv": 7,
        "third_att": 14
+      },
+      {
+       "event": "401862844",
+       "date": "2026-12-12",
+       "opp": "Navy",
+       "opp_id": "2426",
+       "site": "N",
+       "pf": 27,
+       "pa": 24,
+       "result": "W 27-24",
+       "total_yds": 353,
+       "rush_yds": 285,
+       "pass_yds": 68,
+       "to_lost": 0,
+       "to_gained": 1,
+       "third_conv": 4,
+       "third_att": 11
       }
      ],
      "complete": false,
-     "retrieved_at": "2026-11-29T14:31+00:00",
-     "check": "cfbstats season totals matched through 2026-11-28",
+     "retrieved_at": "2026-12-14T05:19+00:00",
+     "check": "cfbstats season totals matched through 2026-12-12",
      "cfbstats_url": "https://cfbstats.com/2026/team/725/index.html"
     },
     "2024": {
@@ -88100,6 +88117,6 @@
    }
   ],
   "source_url": "https://www.espn.com/college-football/rankings",
-  "retrieved_at": "2026-12-10T09:02+00:00"
+  "retrieved_at": "2026-12-14T05:19+00:00"
  }
 }
