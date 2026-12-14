@@ -1,5 +1,5 @@
 {
- "at": "2026-12-14T00:21-05:00",
+ "at": "2026-12-14T01:47-05:00",
  "failed": [],
  "refused": {
   "2026": [
@@ -75,8 +75,8 @@
   "[team] UTSA 2024 REFUSED by validator",
   "[team] West Virginia 2024 REFUSED by validator",
   "[team] 2024: 134 registry teams; 124 sealed, 0 collected, 10 refused by the validator, 0 failed",
-  "[natref] 2026 qb: 44 players stored (2 game logs fetched, 42 unchanged)",
-  "[natref] 2026 rb: 46 players stored (1 game logs fetched, 45 unchanged)",
+  "[natref] 2026 qb: 44 players stored (0 game logs fetched, 44 unchanged)",
+  "[natref] 2026 rb: 46 players stored (0 game logs fetched, 46 unchanged)",
   "[natref] 2026 wr: 54 players stored (0 game logs fetched, 54 unchanged)",
   "[cfp] committee Top 25 unchanged since Week 15 (2026-12-06); no new snapshot",
   "FAILED sections: none",
