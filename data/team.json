@@ -36732,11 +36732,28 @@
        "to_gained": 1,
        "third_conv": 3,
        "third_att": 10
+      },
+      {
+       "event": "401874403",
+       "date": "2026-12-15",
+       "opp": "Kennesaw State",
+       "opp_id": "338",
+       "site": "N",
+       "pf": 29,
+       "pa": 23,
+       "result": "W 29-23",
+       "total_yds": 397,
+       "rush_yds": 148,
+       "pass_yds": 249,
+       "to_lost": 0,
+       "to_gained": 1,
+       "third_conv": 7,
+       "third_att": 15
       }
      ],
      "complete": false,
-     "retrieved_at": "2026-11-29T00:53+00:00",
-     "check": "cfbstats season totals matched through 2026-11-27, except passing yards 2,842 in ESPN box scores vs 2,843 on cfbstats; total yards 4,777 in ESPN box scores vs 4,778 on cfbstats",
+     "retrieved_at": "2026-12-16T22:22+00:00",
+     "check": "cfbstats season totals matched through 2026-12-15, except passing yards 3,091 in ESPN box scores vs 3,092 on cfbstats; total yards 5,174 in ESPN box scores vs 5,175 on cfbstats",
      "cfbstats_url": "https://cfbstats.com/2026/team/719/index.html"
     },
     "2024": {
@@ -44764,11 +44781,28 @@
        "to_gained": 2,
        "third_conv": 3,
        "third_att": 11
+      },
+      {
+       "event": "401874404",
+       "date": "2026-12-15",
+       "opp": "Buffalo",
+       "opp_id": "2084",
+       "site": "N",
+       "pf": 44,
+       "pa": 35,
+       "result": "W 44-35",
+       "total_yds": 502,
+       "rush_yds": 171,
+       "pass_yds": 331,
+       "to_lost": 3,
+       "to_gained": 3,
+       "third_conv": 4,
+       "third_att": 11
       }
      ],
      "complete": false,
-     "retrieved_at": "2026-12-06T22:05+00:00",
-     "check": "cfbstats season totals matched through 2026-12-05, except rushing yards 2,574 in ESPN box scores vs 2,567 on cfbstats; total yards 6,321 in ESPN box scores vs 6,314 on cfbstats; turnovers lost 15 in ESPN box scores vs 14 on cfbstats",
+     "retrieved_at": "2026-12-16T22:22+00:00",
+     "check": "cfbstats season totals matched through 2026-12-15, except rushing yards 2,745 in ESPN box scores vs 2,738 on cfbstats; total yards 6,823 in ESPN box scores vs 6,816 on cfbstats; turnovers lost 18 in ESPN box scores vs 17 on cfbstats",
      "cfbstats_url": "https://cfbstats.com/2026/team/497/index.html"
     },
     "2025": {
@@ -57891,11 +57925,28 @@
        "to_gained": 1,
        "third_conv": 4,
        "third_att": 13
+      },
+      {
+       "event": "401874403",
+       "date": "2026-12-15",
+       "opp": "Tulsa",
+       "opp_id": "202",
+       "site": "N",
+       "pf": 23,
+       "pa": 29,
+       "result": "L 23-29",
+       "total_yds": 439,
+       "rush_yds": 56,
+       "pass_yds": 383,
+       "to_lost": 1,
+       "to_gained": 0,
+       "third_conv": 10,
+       "third_att": 17
       }
      ],
      "complete": false,
-     "retrieved_at": "2026-11-29T14:33+00:00",
-     "check": "cfbstats season totals matched through 2026-11-28",
+     "retrieved_at": "2026-12-16T22:22+00:00",
+     "check": "cfbstats season totals matched through 2026-12-15",
      "cfbstats_url": "https://cfbstats.com/2026/team/1157/index.html"
     },
     "2025": {
@@ -64059,11 +64110,28 @@
        "to_gained": 1,
        "third_conv": 2,
        "third_att": 14
+      },
+      {
+       "event": "401874404",
+       "date": "2026-12-15",
+       "opp": "North Texas",
+       "opp_id": "249",
+       "site": "N",
+       "pf": 35,
+       "pa": 44,
+       "result": "L 35-44",
+       "total_yds": 428,
+       "rush_yds": 178,
+       "pass_yds": 250,
+       "to_lost": 3,
+       "to_gained": 3,
+       "third_conv": 8,
+       "third_att": 16
       }
      ],
      "complete": false,
-     "retrieved_at": "2026-12-06T22:05+00:00",
-     "check": "cfbstats season totals matched through 2026-12-05",
+     "retrieved_at": "2026-12-16T22:22+00:00",
+     "check": "cfbstats season totals matched through 2026-12-15",
      "cfbstats_url": "https://cfbstats.com/2026/team/86/index.html"
     }
    }
@@ -88117,6 +88185,6 @@
    }
   ],
   "source_url": "https://www.espn.com/college-football/rankings",
-  "retrieved_at": "2026-12-14T09:11+00:00"
+  "retrieved_at": "2026-12-16T22:22+00:00"
  }
 }

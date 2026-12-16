@@ -20,7 +20,8 @@ REFUSED: team-season Arizona State 2026: ESPN box scores disagree with cfbstats 
 [team] Boise State 2026: no new games; still matches cfbstats
 [team] Boston College 2026: no new games; still matches cfbstats
 [team] Bowling Green 2026: no new games; still matches cfbstats
-[team] Buffalo 2026: no new games; still matches cfbstats
+STORED team Buffalo 2026: 14 games
+[team] Buffalo 2026: 14 games; matches cfbstats through 2026-12-15
 [team] California 2026: no new games; still matches cfbstats
 [team] Central Michigan 2026: no new games; still matches cfbstats
 [team] Charlotte 2026: no new games; still matches cfbstats
@@ -58,7 +59,8 @@ REFUSED: team-season Florida International 2026: ESPN box scores disagree with c
 [team] James Madison 2026: no new games; still matches cfbstats
 [team] Kansas 2026: no new games; still matches cfbstats
 [team] Kansas State 2026: no new games; still matches cfbstats
-[team] Kennesaw State 2026: no new games; still matches cfbstats
+STORED team Kennesaw State 2026: 13 games
+[team] Kennesaw State 2026: 13 games; matches cfbstats through 2026-12-15
 [team] Kent State 2026: no new games; still matches cfbstats
 [team] Kentucky 2026: no new games; still matches cfbstats
 [team] LSU 2026: no new games; still matches cfbstats
@@ -90,7 +92,8 @@ REFUSED: team-season Navy 2026: ESPN box scores disagree with cfbstats season to
 [team] New Mexico State 2026: no new games; still matches cfbstats
 [team] North Carolina 2026: no new games; still matches cfbstats
 [team] North Dakota State 2026: no new games; still matches cfbstats
-[team] North Texas 2026: no new games; still matches cfbstats
+STORED team North Texas 2026: 14 games
+[team] North Texas 2026: 14 games; matches cfbstats through 2026-12-15
 [team] Northern Illinois 2026: no new games; still matches cfbstats
 [team] Northwestern 2026: no new games; still matches cfbstats
 [team] Notre Dame 2026: no new games; still matches cfbstats
@@ -129,7 +132,8 @@ REFUSED: team-season SMU 2026: ESPN box scores disagree with cfbstats season tot
 [team] Toledo 2026: no new games; still matches cfbstats
 [team] Troy 2026: no new games; still matches cfbstats
 [team] Tulane 2026: no new games; still matches cfbstats
-[team] Tulsa 2026: no new games; still matches cfbstats
+STORED team Tulsa 2026: 13 games
+[team] Tulsa 2026: 13 games; matches cfbstats through 2026-12-15
 [team] UAB 2026: no new games; still matches cfbstats
 [team] UCF 2026: no new games; still matches cfbstats
 [team] UCLA 2026: no new games; still matches cfbstats
@@ -187,12 +191,12 @@ REFUSED: team-season UTSA 2024: ESPN box scores disagree with cfbstats season to
 REFUSED: team-season West Virginia 2024: ESPN box scores disagree with cfbstats season totals {'rush_yds': (2536, 2518)} (ESPN, cfbstats)
 [team] West Virginia 2024 REFUSED by validator
 [team] 2024: 134 registry teams; 124 sealed, 0 collected, 10 refused by the validator, 0 failed
-[natref] 2026 qb: 44 players stored (0 game logs fetched, 44 unchanged)
-STORED natref 2026 qb: 44 players through 2026-12-12
-[natref] 2026 rb: 46 players stored (0 game logs fetched, 46 unchanged)
-STORED natref 2026 rb: 46 players through 2026-12-12
-[natref] 2026 wr: 54 players stored (0 game logs fetched, 54 unchanged)
-STORED natref 2026 wr: 54 players through 2026-12-12
+[natref] 2026 qb: 44 players stored (2 game logs fetched, 42 unchanged)
+STORED natref 2026 qb: 44 players through 2026-12-15
+[natref] 2026 rb: 45 players stored (1 game logs fetched, 44 unchanged)
+STORED natref 2026 rb: 45 players through 2026-12-15
+[natref] 2026 wr: 54 players stored (2 game logs fetched, 52 unchanged)
+STORED natref 2026 wr: 54 players through 2026-12-15
 [natref] 2025 qb: sealed (45 players)
 [natref] 2025 rb: sealed (51 players)
 [natref] 2025 wr: sealed (54 players)
