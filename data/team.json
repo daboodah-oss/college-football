@@ -1490,11 +1490,28 @@
        "to_gained": 2,
        "third_conv": 6,
        "third_att": 16
+      },
+      {
+       "event": "401932016",
+       "date": "2026-12-16",
+       "opp": "Fresno State",
+       "opp_id": "278",
+       "site": "N",
+       "pf": 7,
+       "pa": 38,
+       "result": "L 7-38",
+       "total_yds": 347,
+       "rush_yds": 84,
+       "pass_yds": 263,
+       "to_lost": 2,
+       "to_gained": 0,
+       "third_conv": 5,
+       "third_att": 15
       }
      ],
      "complete": false,
-     "retrieved_at": "2026-11-29T00:53+00:00",
-     "check": "cfbstats season totals matched through 2026-11-27",
+     "retrieved_at": "2026-12-17T23:13+00:00",
+     "check": "cfbstats season totals matched through 2026-12-16",
      "cfbstats_url": "https://cfbstats.com/2026/team/646/index.html"
     },
     "2025": {
@@ -52703,11 +52720,28 @@
        "to_gained": 0,
        "third_conv": 9,
        "third_att": 19
+      },
+      {
+       "event": "401932016",
+       "date": "2026-12-16",
+       "opp": "South Alabama",
+       "opp_id": "6",
+       "site": "N",
+       "pf": 38,
+       "pa": 7,
+       "result": "W 38-7",
+       "total_yds": 394,
+       "rush_yds": 199,
+       "pass_yds": 195,
+       "to_lost": 0,
+       "to_gained": 2,
+       "third_conv": 11,
+       "third_att": 18
       }
      ],
      "complete": false,
-     "retrieved_at": "2026-11-29T14:32+00:00",
-     "check": "cfbstats season totals matched through 2026-11-28",
+     "retrieved_at": "2026-12-17T23:13+00:00",
+     "check": "cfbstats season totals matched through 2026-12-16",
      "cfbstats_url": "https://cfbstats.com/2026/team/96/index.html"
     },
     "2024": {
@@ -88185,6 +88219,6 @@
    }
   ],
   "source_url": "https://www.espn.com/college-football/rankings",
-  "retrieved_at": "2026-12-17T01:37+00:00"
+  "retrieved_at": "2026-12-17T23:13+00:00"
  }
 }
