@@ -1,5 +1,5 @@
 {
- "at": "2026-12-17T18:14-05:00",
+ "at": "2026-12-18T18:13-05:00",
  "failed": [],
  "refused": {
   "2026": [
@@ -22,7 +22,7 @@
  },
  "new_refusals": {},
  "log": [
-  "quick check: new final 2026-12-16 South Alabama Jaguars at Fresno State Bulldogs",
+  "quick check: new final 2026-12-18 Cincinnati Bearcats at Alabama Crimson Tide",
   "[registry] 2026: 138 teams on the cfbstats index, 138 joined to ESPN ids",
   "[team] Arizona State 2026 REFUSED by validator",
   "[team] Coastal Carolina 2026 REFUSED by validator",
@@ -39,7 +39,7 @@
   "[team] 2026: 138 registry teams; 0 sealed, 126 collected, 12 refused by the validator, 0 failed",
   "[natref] 2026 qb: 44 players stored (0 game logs fetched, 44 unchanged)",
   "[natref] 2026 rb: 45 players stored (0 game logs fetched, 45 unchanged)",
-  "[natref] 2026 wr: 54 players stored (1 game logs fetched, 53 unchanged)",
+  "[natref] 2026 wr: 54 players stored (0 game logs fetched, 54 unchanged)",
   "[cfp] committee Top 25 unchanged since Week 15 (2026-12-06); no new snapshot",
   "FAILED sections: none",
   "[team] 2026: 12 team seasons refused by the validator"
@@ -949,6 +949,8 @@
   "401874049",
   "401874403",
   "401874404",
+  "401874405",
+  "401874406",
   "401932016"
  ]
 }
