@@ -1,5 +1,5 @@
 {
- "at": "2026-12-18T18:13-05:00",
+ "at": "2026-12-19T04:52-05:00",
  "failed": [],
  "refused": {
   "2026": [
@@ -22,7 +22,7 @@
  },
  "new_refusals": {},
  "log": [
-  "quick check: new final 2026-12-18 Cincinnati Bearcats at Alabama Crimson Tide",
+  "quick check: new final 2026-12-18 Indiana Hoosiers at BYU Cougars",
   "[registry] 2026: 138 teams on the cfbstats index, 138 joined to ESPN ids",
   "[team] Arizona State 2026 REFUSED by validator",
   "[team] Coastal Carolina 2026 REFUSED by validator",
@@ -947,6 +947,7 @@
   "401871102",
   "401871103",
   "401874049",
+  "401874295",
   "401874403",
   "401874404",
   "401874405",

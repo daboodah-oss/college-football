@@ -16991,11 +16991,28 @@
        "to_gained": 2,
        "third_conv": 2,
        "third_att": 11
+      },
+      {
+       "event": "401874295",
+       "date": "2026-12-18",
+       "opp": "BYU",
+       "opp_id": "252",
+       "site": "A",
+       "pf": 21,
+       "pa": 31,
+       "result": "L 21-31",
+       "total_yds": 353,
+       "rush_yds": 129,
+       "pass_yds": 224,
+       "to_lost": 2,
+       "to_gained": 1,
+       "third_conv": 6,
+       "third_att": 12
       }
      ],
      "complete": false,
-     "retrieved_at": "2026-12-06T22:05+00:00",
-     "check": "cfbstats season totals matched through 2026-12-05",
+     "retrieved_at": "2026-12-19T09:51+00:00",
+     "check": "not cross-checked yet: cfbstats is through 2026-12-16, ESPN's latest game is 2026-12-18",
      "cfbstats_url": "https://cfbstats.com/2026/team/306/index.html"
     },
     "2024": {
@@ -46267,11 +46284,28 @@
        "to_gained": 1,
        "third_conv": 7,
        "third_att": 11
+      },
+      {
+       "event": "401874295",
+       "date": "2026-12-18",
+       "opp": "Indiana",
+       "opp_id": "84",
+       "site": "H",
+       "pf": 31,
+       "pa": 21,
+       "result": "W 31-21",
+       "total_yds": 332,
+       "rush_yds": 163,
+       "pass_yds": 169,
+       "to_lost": 1,
+       "to_gained": 2,
+       "third_conv": 9,
+       "third_att": 14
       }
      ],
      "complete": false,
-     "retrieved_at": "2026-11-29T14:31+00:00",
-     "check": "cfbstats season totals matched through 2026-11-28",
+     "retrieved_at": "2026-12-19T09:51+00:00",
+     "check": "not cross-checked yet: cfbstats is through 2026-12-16, ESPN's latest game is 2026-12-18",
      "cfbstats_url": "https://cfbstats.com/2026/team/77/index.html"
     },
     "2024": {
@@ -88287,6 +88321,6 @@
    }
   ],
   "source_url": "https://www.espn.com/college-football/rankings",
-  "retrieved_at": "2026-12-18T23:12+00:00"
+  "retrieved_at": "2026-12-19T09:51+00:00"
  }
 }
