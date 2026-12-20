@@ -1,5 +1,5 @@
 {
- "at": "2026-12-19T20:26-05:00",
+ "at": "2026-12-20T04:44-05:00",
  "failed": [],
  "refused": {
   "2026": [
@@ -22,7 +22,7 @@
  },
  "new_refusals": {},
  "log": [
-  "quick check: new final 2026-12-19 Boise State Broncos at Texas Longhorns",
+  "quick check: new final 2026-12-19 Texas Tech Red Raiders at Miami Hurricanes",
   "[registry] 2026: 138 teams on the cfbstats index, 138 joined to ESPN ids",
   "[team] Arizona State 2026 REFUSED by validator",
   "[team] Coastal Carolina 2026 REFUSED by validator",
@@ -950,6 +950,7 @@
   "401874295",
   "401874296",
   "401874297",
+  "401874298",
   "401874403",
   "401874404",
   "401874405",

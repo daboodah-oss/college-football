@@ -72610,11 +72610,28 @@
        "to_gained": 1,
        "third_conv": 6,
        "third_att": 13
+      },
+      {
+       "event": "401874298",
+       "date": "2026-12-19",
+       "opp": "Texas Tech",
+       "opp_id": "2641",
+       "site": "H",
+       "pf": 35,
+       "pa": 33,
+       "result": "W 35-33",
+       "total_yds": 388,
+       "rush_yds": 28,
+       "pass_yds": 360,
+       "to_lost": 0,
+       "to_gained": 2,
+       "third_conv": 6,
+       "third_att": 17
       }
      ],
      "complete": false,
-     "retrieved_at": "2026-12-06T22:05+00:00",
-     "check": "cfbstats season totals matched through 2026-12-05, except passing yards 4,211 in ESPN box scores vs 4,204 on cfbstats; total yards 6,467 in ESPN box scores vs 6,460 on cfbstats",
+     "retrieved_at": "2026-12-20T09:43+00:00",
+     "check": "not cross-checked yet: cfbstats is through 2026-12-18, ESPN's latest game is 2026-12-19",
      "cfbstats_url": "https://cfbstats.com/2026/team/415/index.html"
     },
     "2025": {
@@ -84490,11 +84507,28 @@
        "to_gained": 1,
        "third_conv": 7,
        "third_att": 18
+      },
+      {
+       "event": "401874298",
+       "date": "2026-12-19",
+       "opp": "Miami",
+       "opp_id": "2390",
+       "site": "A",
+       "pf": 33,
+       "pa": 35,
+       "result": "L 33-35",
+       "total_yds": 405,
+       "rush_yds": 165,
+       "pass_yds": 240,
+       "to_lost": 2,
+       "to_gained": 0,
+       "third_conv": 3,
+       "third_att": 15
       }
      ],
      "complete": false,
-     "retrieved_at": "2026-12-05T15:12+00:00",
-     "check": "cfbstats season totals matched through 2026-12-04",
+     "retrieved_at": "2026-12-20T09:44+00:00",
+     "check": "not cross-checked yet: cfbstats is through 2026-12-18, ESPN's latest game is 2026-12-19",
      "cfbstats_url": "https://cfbstats.com/2026/team/700/index.html"
     },
     "2025": {
@@ -88389,6 +88423,6 @@
    }
   ],
   "source_url": "https://www.espn.com/college-football/rankings",
-  "retrieved_at": "2026-12-20T01:24+00:00"
+  "retrieved_at": "2026-12-20T09:43+00:00"
  }
 }
