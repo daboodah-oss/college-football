@@ -33340,11 +33340,28 @@
        "to_gained": 2,
        "third_conv": 5,
        "third_att": 12
+      },
+      {
+       "event": "401874409",
+       "date": "2026-12-22",
+       "opp": "Delaware",
+       "opp_id": "48",
+       "site": "N",
+       "pf": 28,
+       "pa": 9,
+       "result": "W 28-9",
+       "total_yds": 406,
+       "rush_yds": 317,
+       "pass_yds": 89,
+       "to_lost": 1,
+       "to_gained": 3,
+       "third_conv": 3,
+       "third_att": 11
       }
      ],
      "complete": false,
-     "retrieved_at": "2026-11-25T18:52+00:00",
-     "check": "cfbstats season totals matched through 2026-11-24",
+     "retrieved_at": "2026-12-23T20:13+00:00",
+     "check": "cfbstats season totals matched through 2026-12-22",
      "cfbstats_url": "https://cfbstats.com/2026/team/414/index.html"
     },
     "2025": {
@@ -49727,11 +49744,28 @@
        "to_gained": 0,
        "third_conv": 9,
        "third_att": 18
+      },
+      {
+       "event": "401874411",
+       "date": "2026-12-22",
+       "opp": "Arizona State",
+       "opp_id": "9",
+       "site": "N",
+       "pf": 41,
+       "pa": 23,
+       "result": "W 41-23",
+       "total_yds": 356,
+       "rush_yds": 63,
+       "pass_yds": 293,
+       "to_lost": 0,
+       "to_gained": 2,
+       "third_conv": 6,
+       "third_att": 16
       }
      ],
      "complete": false,
-     "retrieved_at": "2026-11-29T14:37+00:00",
-     "check": "cfbstats season totals matched through 2026-11-28",
+     "retrieved_at": "2026-12-23T20:13+00:00",
+     "check": "cfbstats season totals matched through 2026-12-22",
      "cfbstats_url": "https://cfbstats.com/2026/team/756/index.html"
     },
     "2025": {
@@ -53514,11 +53548,28 @@
        "to_gained": 2,
        "third_conv": 6,
        "third_att": 13
+      },
+      {
+       "event": "401874410",
+       "date": "2026-12-22",
+       "opp": "Toledo",
+       "opp_id": "2649",
+       "site": "N",
+       "pf": 21,
+       "pa": 13,
+       "result": "W 21-13",
+       "total_yds": 301,
+       "rush_yds": 75,
+       "pass_yds": 226,
+       "to_lost": 1,
+       "to_gained": 0,
+       "third_conv": 3,
+       "third_att": 11
       }
      ],
      "complete": false,
-     "retrieved_at": "2026-12-05T15:11+00:00",
-     "check": "cfbstats season totals matched through 2026-12-04, except passing yards 3,630 in ESPN box scores vs 3,636 on cfbstats; total yards 5,458 in ESPN box scores vs 5,464 on cfbstats",
+     "retrieved_at": "2026-12-23T20:13+00:00",
+     "check": "cfbstats season totals matched through 2026-12-22, except passing yards 3,856 in ESPN box scores vs 3,862 on cfbstats; total yards 5,759 in ESPN box scores vs 5,765 on cfbstats",
      "cfbstats_url": "https://cfbstats.com/2026/team/253/index.html"
     },
     "2024": {
@@ -56002,11 +56053,28 @@
        "to_gained": 1,
        "third_conv": 5,
        "third_att": 14
+      },
+      {
+       "event": "401874408",
+       "date": "2026-12-21",
+       "opp": "Western Michigan",
+       "opp_id": "2711",
+       "site": "N",
+       "pf": 65,
+       "pa": 17,
+       "result": "W 65-17",
+       "total_yds": 482,
+       "rush_yds": 275,
+       "pass_yds": 207,
+       "to_lost": 1,
+       "to_gained": 2,
+       "third_conv": 7,
+       "third_att": 12
       }
      ],
      "complete": false,
-     "retrieved_at": "2026-11-29T14:36+00:00",
-     "check": "cfbstats season totals matched through 2026-11-28, except third-down attempts 172 in ESPN box scores vs 171 on cfbstats; third-down conversions 92 in ESPN box scores vs 91 on cfbstats",
+     "retrieved_at": "2026-12-23T20:13+00:00",
+     "check": "cfbstats season totals matched through 2026-12-22, except third-down attempts 184 in ESPN box scores vs 183 on cfbstats; third-down conversions 99 in ESPN box scores vs 98 on cfbstats; turnovers gained 14 in ESPN box scores vs 13 on cfbstats",
      "cfbstats_url": "https://cfbstats.com/2026/team/670/index.html"
     },
     "2025": {
@@ -61831,11 +61899,28 @@
        "to_gained": 1,
        "third_conv": 4,
        "third_att": 12
+      },
+      {
+       "event": "401874407",
+       "date": "2026-12-21",
+       "opp": "Middle Tennessee",
+       "opp_id": "2393",
+       "site": "N",
+       "pf": 45,
+       "pa": 10,
+       "result": "W 45-10",
+       "total_yds": 504,
+       "rush_yds": 261,
+       "pass_yds": 243,
+       "to_lost": 0,
+       "to_gained": 2,
+       "third_conv": 6,
+       "third_att": 11
       }
      ],
      "complete": false,
-     "retrieved_at": "2026-11-29T00:52+00:00",
-     "check": "cfbstats season totals matched through 2026-11-27",
+     "retrieved_at": "2026-12-23T20:12+00:00",
+     "check": "cfbstats season totals matched through 2026-12-22",
      "cfbstats_url": "https://cfbstats.com/2026/team/27/index.html"
     },
     "2025": {
@@ -73353,11 +73438,28 @@
        "to_gained": 4,
        "third_conv": 3,
        "third_att": 8
+      },
+      {
+       "event": "401874407",
+       "date": "2026-12-21",
+       "opp": "App State",
+       "opp_id": "2026",
+       "site": "N",
+       "pf": 10,
+       "pa": 45,
+       "result": "L 10-45",
+       "total_yds": 308,
+       "rush_yds": 110,
+       "pass_yds": 198,
+       "to_lost": 2,
+       "to_gained": 0,
+       "third_conv": 3,
+       "third_att": 15
       }
      ],
      "complete": false,
-     "retrieved_at": "2026-11-29T14:33+00:00",
-     "check": "cfbstats season totals matched through 2026-11-28, except rushing yards 1,887 in ESPN box scores vs 1,881 on cfbstats; total yards 4,482 in ESPN box scores vs 4,476 on cfbstats",
+     "retrieved_at": "2026-12-23T20:13+00:00",
+     "check": "cfbstats season totals matched through 2026-12-22",
      "cfbstats_url": "https://cfbstats.com/2026/team/419/index.html"
     },
     "2025": {
@@ -85233,11 +85335,28 @@
        "to_gained": 1,
        "third_conv": 8,
        "third_att": 17
+      },
+      {
+       "event": "401874410",
+       "date": "2026-12-22",
+       "opp": "Georgia Southern",
+       "opp_id": "290",
+       "site": "N",
+       "pf": 13,
+       "pa": 21,
+       "result": "L 13-21",
+       "total_yds": 186,
+       "rush_yds": 63,
+       "pass_yds": 123,
+       "to_lost": 0,
+       "to_gained": 1,
+       "third_conv": 6,
+       "third_att": 18
       }
      ],
      "complete": false,
-     "retrieved_at": "2026-12-06T22:05+00:00",
-     "check": "cfbstats season totals matched through 2026-12-05, except rushing yards 2,444 in ESPN box scores vs 2,440 on cfbstats; total yards 5,658 in ESPN box scores vs 5,654 on cfbstats",
+     "retrieved_at": "2026-12-23T20:13+00:00",
+     "check": "cfbstats season totals matched through 2026-12-22, except rushing yards 2,507 in ESPN box scores vs 2,503 on cfbstats; total yards 5,844 in ESPN box scores vs 5,840 on cfbstats",
      "cfbstats_url": "https://cfbstats.com/2026/team/709/index.html"
     },
     "2025": {
@@ -87063,11 +87182,28 @@
        "to_gained": 0,
        "third_conv": 10,
        "third_att": 17
+      },
+      {
+       "event": "401874408",
+       "date": "2026-12-21",
+       "opp": "Texas State",
+       "opp_id": "326",
+       "site": "N",
+       "pf": 17,
+       "pa": 65,
+       "result": "L 17-65",
+       "total_yds": 244,
+       "rush_yds": 31,
+       "pass_yds": 213,
+       "to_lost": 2,
+       "to_gained": 1,
+       "third_conv": 3,
+       "third_att": 16
       }
      ],
      "complete": false,
-     "retrieved_at": "2026-11-25T18:53+00:00",
-     "check": "cfbstats season totals matched through 2026-11-24",
+     "retrieved_at": "2026-12-23T20:13+00:00",
+     "check": "cfbstats season totals matched through 2026-12-22, except turnovers lost 13 in ESPN box scores vs 12 on cfbstats",
      "cfbstats_url": "https://cfbstats.com/2026/team/774/index.html"
     },
     "2025": {
@@ -88423,6 +88559,6 @@
    }
   ],
   "source_url": "https://www.espn.com/college-football/rankings",
-  "retrieved_at": "2026-12-20T23:53+00:00"
+  "retrieved_at": "2026-12-23T20:12+00:00"
  }
 }
