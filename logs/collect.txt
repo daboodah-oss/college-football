@@ -6,8 +6,7 @@ STORED AP Top 25 2026-12-06 1 Georgia, 2 Utah, 3 Notre Dame, 4 Wake Forest, 5 Te
 [team] Air Force 2026: no new games; still matches cfbstats
 [team] Akron 2026: no new games; still matches cfbstats
 [team] Alabama 2026: no new games; still matches cfbstats
-STORED team App State 2026: 13 games
-[team] App State 2026: 13 games; matches cfbstats through 2026-12-22
+[team] App State 2026: no new games; still matches cfbstats
 [team] Arizona 2026: no new games; still matches cfbstats
 REFUSED: team-season Arizona State 2026: ESPN box scores disagree with cfbstats season totals {'rush_yds': (1776, 1760)} (ESPN, cfbstats)
 [team] Arizona State 2026 REFUSED by validator
@@ -46,8 +45,7 @@ REFUSED: team-season Florida International 2026: ESPN box scores disagree with c
 [team] Florida State 2026: no new games; still matches cfbstats
 [team] Fresno State 2026: no new games; still matches cfbstats
 [team] Georgia 2026: no new games; still matches cfbstats
-STORED team Georgia Southern 2026: 14 games
-[team] Georgia Southern 2026: 14 games; matches cfbstats through 2026-12-22
+[team] Georgia Southern 2026: no new games; still matches cfbstats
 [team] Georgia State 2026: no new games; still matches cfbstats
 [team] Georgia Tech 2026: no new games; still matches cfbstats
 [team] Hawai'i 2026: no new games; still matches cfbstats
@@ -74,12 +72,10 @@ STORED team Georgia Southern 2026: 14 games
 [team] Massachusetts 2026: no new games; still matches cfbstats
 [team] Memphis 2026: no new games; still matches cfbstats
 [team] Miami 2026: no new games; still matches cfbstats
-STORED team Miami (OH) 2026: 13 games
-[team] Miami (OH) 2026: 13 games; matches cfbstats through 2026-12-22
+[team] Miami (OH) 2026: no new games; still matches cfbstats
 [team] Michigan 2026: no new games; still matches cfbstats
 [team] Michigan State 2026: no new games; still matches cfbstats
-STORED team Middle Tennessee 2026: 13 games
-[team] Middle Tennessee 2026: 13 games; matches cfbstats through 2026-12-22
+[team] Middle Tennessee 2026: no new games; still matches cfbstats
 [team] Minnesota 2026: no new games; still matches cfbstats
 [team] Mississippi State 2026: no new games; still matches cfbstats
 [team] Missouri 2026: no new games; still matches cfbstats
@@ -128,11 +124,9 @@ REFUSED: team-season SMU 2026: ESPN box scores disagree with cfbstats season tot
 [team] Tennessee 2026: no new games; still matches cfbstats
 [team] Texas 2026: no new games; still matches cfbstats
 [team] Texas A&M 2026: no new games; still matches cfbstats
-STORED team Texas State 2026: 13 games
-[team] Texas State 2026: 13 games; matches cfbstats through 2026-12-22
+[team] Texas State 2026: no new games; still matches cfbstats
 [team] Texas Tech 2026: no new games; still matches cfbstats
-STORED team Toledo 2026: 14 games
-[team] Toledo 2026: 14 games; matches cfbstats through 2026-12-22
+[team] Toledo 2026: no new games; still matches cfbstats
 [team] Troy 2026: no new games; still matches cfbstats
 [team] Tulane 2026: no new games; still matches cfbstats
 [team] Tulsa 2026: no new games; still matches cfbstats
@@ -152,13 +146,11 @@ REFUSED: team-season South Florida 2026: ESPN box scores disagree with cfbstats 
 REFUSED: team-season Virginia Tech 2026: ESPN box scores disagree with cfbstats season totals {'rush_yds': (1441, 1452)} (ESPN, cfbstats)
 [team] Virginia Tech 2026 REFUSED by validator
 [team] Wake Forest 2026: no new games; still matches cfbstats
-STORED team Washington 2026: 13 games
-[team] Washington 2026: 13 games; matches cfbstats through 2026-12-22
+[team] Washington 2026: no new games; still matches cfbstats
 [team] Washington State 2026: no new games; still matches cfbstats
 [team] West Virginia 2026: no new games; still matches cfbstats
 [team] Western Kentucky 2026: no new games; still matches cfbstats
-STORED team Western Michigan 2026: 13 games
-[team] Western Michigan 2026: 13 games; matches cfbstats through 2026-12-22
+[team] Western Michigan 2026: no new games; still matches cfbstats
 [team] Wisconsin 2026: no new games; still matches cfbstats
 [team] Wyoming 2026: no new games; still matches cfbstats
 [team] 2026: 138 registry teams; 0 sealed, 126 collected, 12 refused by the validator, 0 failed
@@ -195,11 +187,11 @@ REFUSED: team-season UTSA 2024: ESPN box scores disagree with cfbstats season to
 REFUSED: team-season West Virginia 2024: ESPN box scores disagree with cfbstats season totals {'rush_yds': (2536, 2518)} (ESPN, cfbstats)
 [team] West Virginia 2024 REFUSED by validator
 [team] 2024: 134 registry teams; 124 sealed, 0 collected, 10 refused by the validator, 0 failed
-[natref] 2026 qb: 43 players stored (3 game logs fetched, 40 unchanged)
+[natref] 2026 qb: 43 players stored (0 game logs fetched, 43 unchanged)
 STORED natref 2026 qb: 43 players through 2026-12-22
-[natref] 2026 rb: 45 players stored (5 game logs fetched, 40 unchanged)
+[natref] 2026 rb: 45 players stored (0 game logs fetched, 45 unchanged)
 STORED natref 2026 rb: 45 players through 2026-12-22
-[natref] 2026 wr: 55 players stored (5 game logs fetched, 50 unchanged)
+[natref] 2026 wr: 55 players stored (0 game logs fetched, 55 unchanged)
 STORED natref 2026 wr: 55 players through 2026-12-22
 [natref] 2025 qb: sealed (45 players)
 [natref] 2025 rb: sealed (51 players)
