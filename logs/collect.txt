@@ -54,7 +54,8 @@ REFUSED: team-season Florida International 2026: ESPN box scores disagree with c
 [team] Indiana 2026: no new games; still matches cfbstats
 [team] Iowa 2026: no new games; still matches cfbstats
 [team] Iowa State 2026: no new games; still matches cfbstats
-[team] Jacksonville State 2026: no new games; still matches cfbstats
+STORED team Jacksonville State 2026: 14 games
+[team] Jacksonville State 2026: 14 games; not cross-checked yet: cfbstats is through 2026-12-22, ESPN's latest game is 2026-12-23
 [team] James Madison 2026: no new games; still matches cfbstats
 [team] Kansas 2026: no new games; still matches cfbstats
 [team] Kansas State 2026: no new games; still matches cfbstats
@@ -63,7 +64,8 @@ REFUSED: team-season Florida International 2026: ESPN box scores disagree with c
 [team] Kentucky 2026: no new games; still matches cfbstats
 [team] LSU 2026: no new games; still matches cfbstats
 [team] Liberty 2026: no new games; still matches cfbstats
-[team] Louisiana 2026: no new games; still matches cfbstats
+STORED team Louisiana 2026: 13 games
+[team] Louisiana 2026: 13 games; not cross-checked yet: cfbstats is through 2026-12-22, ESPN's latest game is 2026-12-23
 [team] Louisiana Tech 2026: no new games; still matches cfbstats
 [team] UL Monroe 2026: no new games; still matches cfbstats
 [team] Louisville 2026: no new games; still matches cfbstats

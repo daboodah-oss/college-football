@@ -11026,11 +11026,28 @@
        "to_gained": 0,
        "third_conv": 7,
        "third_att": 12
+      },
+      {
+       "event": "401874412",
+       "date": "2026-12-23",
+       "opp": "Louisiana",
+       "opp_id": "309",
+       "site": "N",
+       "pf": 25,
+       "pa": 31,
+       "result": "L 25-31",
+       "total_yds": 271,
+       "rush_yds": 35,
+       "pass_yds": 236,
+       "to_lost": 3,
+       "to_gained": 2,
+       "third_conv": 2,
+       "third_att": 8
       }
      ],
      "complete": false,
-     "retrieved_at": "2026-12-05T15:11+00:00",
-     "check": "cfbstats season totals matched through 2026-12-04, except passing yards 2,939 in ESPN box scores vs 2,934 on cfbstats; total yards 4,959 in ESPN box scores vs 4,954 on cfbstats; third-down attempts 149 in ESPN box scores vs 150 on cfbstats; third-down conversions 66 in ESPN box scores vs 67 on cfbstats",
+     "retrieved_at": "2026-12-24T00:53+00:00",
+     "check": "not cross-checked yet: cfbstats is through 2026-12-22, ESPN's latest game is 2026-12-23",
      "cfbstats_url": "https://cfbstats.com/2026/team/315/index.html"
     },
     "2025": {
@@ -54686,11 +54703,28 @@
        "to_gained": 2,
        "third_conv": 3,
        "third_att": 10
+      },
+      {
+       "event": "401874412",
+       "date": "2026-12-23",
+       "opp": "Jacksonville State",
+       "opp_id": "55",
+       "site": "N",
+       "pf": 31,
+       "pa": 25,
+       "result": "W 31-25",
+       "total_yds": 425,
+       "rush_yds": 243,
+       "pass_yds": 182,
+       "to_lost": 2,
+       "to_gained": 3,
+       "third_conv": 7,
+       "third_att": 16
       }
      ],
      "complete": false,
-     "retrieved_at": "2026-11-29T14:33+00:00",
-     "check": "cfbstats season totals matched through 2026-11-28, except rushing yards 2,465 in ESPN box scores vs 2,464 on cfbstats; passing yards 2,094 in ESPN box scores vs 2,096 on cfbstats; total yards 4,559 in ESPN box scores vs 4,560 on cfbstats; third-down attempts 143 in ESPN box scores vs 142 on cfbstats; third-down conversions 60 in ESPN box scores vs 59 on cfbstats",
+     "retrieved_at": "2026-12-24T00:53+00:00",
+     "check": "not cross-checked yet: cfbstats is through 2026-12-22, ESPN's latest game is 2026-12-23",
      "cfbstats_url": "https://cfbstats.com/2026/team/671/index.html"
     },
     "2025": {
@@ -88559,6 +88593,6 @@
    }
   ],
   "source_url": "https://www.espn.com/college-football/rankings",
-  "retrieved_at": "2026-12-23T21:35+00:00"
+  "retrieved_at": "2026-12-24T00:53+00:00"
  }
 }
