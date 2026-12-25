@@ -4161,11 +4161,28 @@
        "to_gained": 1,
        "third_conv": 4,
        "third_att": 13
+      },
+      {
+       "event": "401874416",
+       "date": "2026-12-24",
+       "opp": "UNLV",
+       "opp_id": "2439",
+       "site": "N",
+       "pf": 25,
+       "pa": 47,
+       "result": "L 25-47",
+       "total_yds": 463,
+       "rush_yds": 275,
+       "pass_yds": 188,
+       "to_lost": 2,
+       "to_gained": 0,
+       "third_conv": 4,
+       "third_att": 14
       }
      ],
      "complete": false,
-     "retrieved_at": "2026-12-05T15:12+00:00",
-     "check": "cfbstats season totals matched through 2026-12-04",
+     "retrieved_at": "2026-12-25T04:33+00:00",
+     "check": "not cross-checked yet: cfbstats is through 2026-12-23, ESPN's latest game is 2026-12-24",
      "cfbstats_url": "https://cfbstats.com/2026/team/626/index.html"
     },
     "2024": {
@@ -75502,11 +75519,28 @@
        "to_gained": 1,
        "third_conv": 5,
        "third_att": 11
+      },
+      {
+       "event": "401874416",
+       "date": "2026-12-24",
+       "opp": "San Diego State",
+       "opp_id": "21",
+       "site": "N",
+       "pf": 47,
+       "pa": 25,
+       "result": "W 47-25",
+       "total_yds": 558,
+       "rush_yds": 266,
+       "pass_yds": 292,
+       "to_lost": 0,
+       "to_gained": 2,
+       "third_conv": 4,
+       "third_att": 12
       }
      ],
      "complete": false,
-     "retrieved_at": "2026-11-29T14:36+00:00",
-     "check": "cfbstats season totals matched through 2026-11-28",
+     "retrieved_at": "2026-12-25T04:33+00:00",
+     "check": "not cross-checked yet: cfbstats is through 2026-12-23, ESPN's latest game is 2026-12-24",
      "cfbstats_url": "https://cfbstats.com/2026/team/465/index.html"
     },
     "2025": {
@@ -88729,6 +88763,6 @@
    }
   ],
   "source_url": "https://www.espn.com/college-football/rankings",
-  "retrieved_at": "2026-12-24T23:49+00:00"
+  "retrieved_at": "2026-12-25T04:33+00:00"
  }
 }
