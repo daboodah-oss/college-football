@@ -1,5 +1,5 @@
 {
- "at": "2026-12-26T21:36-05:00",
+ "at": "2026-12-26T23:13-05:00",
  "failed": [],
  "refused": {
   "2026": [
@@ -22,7 +22,7 @@
  },
  "new_refusals": {},
  "log": [
-  "quick check: new final 2026-12-26 Illinois Fighting Illini at North Carolina Tar Heels",
+  "quick check: new final 2026-12-26 Minnesota Golden Gophers at UCF Knights",
   "[registry] 2026: 138 teams on the cfbstats index, 138 joined to ESPN ids",
   "[team] Arizona State 2026 REFUSED by validator",
   "[team] Coastal Carolina 2026 REFUSED by validator",
@@ -969,6 +969,7 @@
   "401874418",
   "401874419",
   "401874420",
+  "401874422",
   "401915245",
   "401932016"
  ]
