@@ -1,5 +1,5 @@
 {
- "at": "2026-12-26T18:14-05:00",
+ "at": "2026-12-26T21:36-05:00",
  "failed": [],
  "refused": {
   "2026": [
@@ -22,7 +22,7 @@
  },
  "new_refusals": {},
  "log": [
-  "quick check: new final 2026-12-26 Virginia Cavaliers at Northwestern Wildcats",
+  "quick check: new final 2026-12-26 Illinois Fighting Illini at North Carolina Tar Heels",
   "[registry] 2026: 138 teams on the cfbstats index, 138 joined to ESPN ids",
   "[team] Arizona State 2026 REFUSED by validator",
   "[team] Coastal Carolina 2026 REFUSED by validator",
@@ -38,8 +38,8 @@
   "[team] Virginia Tech 2026 REFUSED by validator",
   "[team] 2026: 138 registry teams; 0 sealed, 126 collected, 12 refused by the validator, 0 failed",
   "[natref] 2026 qb: 44 players stored (0 game logs fetched, 44 unchanged)",
-  "[natref] 2026 rb: 46 players stored (3 game logs fetched, 43 unchanged)",
-  "[natref] 2026 wr: 54 players stored (1 game logs fetched, 53 unchanged)",
+  "[natref] 2026 rb: 46 players stored (0 game logs fetched, 46 unchanged)",
+  "[natref] 2026 wr: 54 players stored (0 game logs fetched, 54 unchanged)",
   "[cfp] committee Top 25 unchanged since Week 15 (2026-12-06); no new snapshot",
   "FAILED sections: none",
   "[team] 2026: 12 team seasons refused by the validator"
@@ -967,6 +967,8 @@
   "401874416",
   "401874417",
   "401874418",
+  "401874419",
+  "401874420",
   "401915245",
   "401932016"
  ]
