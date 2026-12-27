@@ -1,5 +1,5 @@
 {
- "at": "2026-12-27T14:12-05:00",
+ "at": "2026-12-27T16:02-05:00",
  "failed": [],
  "refused": {
   "2026": [
@@ -42,11 +42,7 @@
   "2025": 136,
   "2024": 134
  },
- "new_refusals": {
-  "2026": [
-   "UCF"
-  ]
- },
+ "new_refusals": {},
  "log": [
   "[registry] 2026: 138 teams on the cfbstats index, 138 joined to ESPN ids",
   "[team] Arizona State 2026 REFUSED by validator",
@@ -82,11 +78,11 @@
   "[team] West Virginia 2024 REFUSED by validator",
   "[team] 2024: 134 registry teams; 124 sealed, 0 collected, 10 refused by the validator, 0 failed",
   "[natref] 2026 qb: 43 players stored (0 game logs fetched, 43 unchanged)",
-  "[natref] 2026 rb: 46 players stored (1 game logs fetched, 45 unchanged)",
-  "[natref] 2026 wr: 54 players stored (3 game logs fetched, 51 unchanged)",
+  "[natref] 2026 rb: 46 players stored (0 game logs fetched, 46 unchanged)",
+  "[natref] 2026 wr: 54 players stored (0 game logs fetched, 54 unchanged)",
   "[cfp] committee Top 25 unchanged since Week 15 (2026-12-06); no new snapshot",
   "FAILED sections: none",
-  "[team] 2026: 13 team seasons refused by the validator (new since the last run: UCF)",
+  "[team] 2026: 13 team seasons refused by the validator",
   "[team] 2025: 5 team seasons refused by the validator",
   "[team] 2024: 10 team seasons refused by the validator"
  ],

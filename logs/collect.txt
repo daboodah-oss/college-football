@@ -22,8 +22,7 @@ REFUSED: team-season Arizona State 2026: ESPN box scores disagree with cfbstats 
 [team] Bowling Green 2026: no new games; still matches cfbstats
 [team] Buffalo 2026: no new games; still matches cfbstats
 [team] California 2026: no new games; still matches cfbstats
-STORED team Central Michigan 2026: 13 games
-[team] Central Michigan 2026: 13 games; matches cfbstats through 2026-12-26
+[team] Central Michigan 2026: no new games; still matches cfbstats
 [team] Charlotte 2026: no new games; still matches cfbstats
 [team] Cincinnati 2026: no new games; still matches cfbstats
 [team] Clemson 2026: no new games; still matches cfbstats
@@ -51,14 +50,12 @@ REFUSED: team-season Florida International 2026: ESPN box scores disagree with c
 [team] Georgia Tech 2026: no new games; still matches cfbstats
 [team] Hawai'i 2026: no new games; still matches cfbstats
 [team] Houston 2026: no new games; still matches cfbstats
-STORED team Illinois 2026: 13 games
-[team] Illinois 2026: 13 games; matches cfbstats through 2026-12-26
+[team] Illinois 2026: no new games; still matches cfbstats
 [team] Indiana 2026: no new games; still matches cfbstats
 [team] Iowa 2026: no new games; still matches cfbstats
 [team] Iowa State 2026: no new games; still matches cfbstats
 [team] Jacksonville State 2026: no new games; still matches cfbstats
-STORED team James Madison 2026: 13 games
-[team] James Madison 2026: 13 games; matches cfbstats through 2026-12-26
+[team] James Madison 2026: no new games; still matches cfbstats
 [team] Kansas 2026: no new games; still matches cfbstats
 [team] Kansas State 2026: no new games; still matches cfbstats
 [team] Kennesaw State 2026: no new games; still matches cfbstats
@@ -70,8 +67,7 @@ STORED team James Madison 2026: 13 games
 [team] Louisiana Tech 2026: no new games; still matches cfbstats
 [team] UL Monroe 2026: no new games; still matches cfbstats
 [team] Louisville 2026: no new games; still matches cfbstats
-STORED team Marshall 2026: 13 games
-[team] Marshall 2026: 13 games; matches cfbstats through 2026-12-26
+[team] Marshall 2026: no new games; still matches cfbstats
 [team] Maryland 2026: no new games; still matches cfbstats
 [team] Massachusetts 2026: no new games; still matches cfbstats
 [team] Memphis 2026: no new games; still matches cfbstats
@@ -80,8 +76,7 @@ STORED team Marshall 2026: 13 games
 [team] Michigan 2026: no new games; still matches cfbstats
 [team] Michigan State 2026: no new games; still matches cfbstats
 [team] Middle Tennessee 2026: no new games; still matches cfbstats
-STORED team Minnesota 2026: 13 games
-[team] Minnesota 2026: 13 games; matches cfbstats through 2026-12-26
+[team] Minnesota 2026: no new games; still matches cfbstats
 [team] Mississippi State 2026: no new games; still matches cfbstats
 [team] Missouri 2026: no new games; still matches cfbstats
 REFUSED: team-season Missouri State 2026: ESPN box scores disagree with cfbstats season totals {'rush_yds': (1487, 1478)} (ESPN, cfbstats)
@@ -93,13 +88,11 @@ REFUSED: team-season Navy 2026: ESPN box scores disagree with cfbstats season to
 [team] Nevada 2026: no new games; still matches cfbstats
 [team] New Mexico 2026: no new games; still matches cfbstats
 [team] New Mexico State 2026: no new games; still matches cfbstats
-STORED team North Carolina 2026: 13 games
-[team] North Carolina 2026: 13 games; matches cfbstats through 2026-12-26
+[team] North Carolina 2026: no new games; still matches cfbstats
 [team] North Dakota State 2026: no new games; still matches cfbstats
 [team] North Texas 2026: no new games; still matches cfbstats
 [team] Northern Illinois 2026: no new games; still matches cfbstats
-STORED team Northwestern 2026: 13 games
-[team] Northwestern 2026: 13 games; matches cfbstats through 2026-12-26
+[team] Northwestern 2026: no new games; still matches cfbstats
 [team] Notre Dame 2026: no new games; still matches cfbstats
 REFUSED: team-season Ohio 2026: ESPN box scores disagree with cfbstats season totals {'rush_yds': (2174, 2162)} (ESPN, cfbstats)
 [team] Ohio 2026 REFUSED by validator
@@ -111,8 +104,7 @@ REFUSED: team-season Ohio 2026: ESPN box scores disagree with cfbstats season to
 [team] Oregon 2026: no new games; still matches cfbstats
 [team] Oregon State 2026: no new games; still matches cfbstats
 [team] Penn State 2026: no new games; still matches cfbstats
-STORED team Pittsburgh 2026: 13 games
-[team] Pittsburgh 2026: 13 games; matches cfbstats through 2026-12-26
+[team] Pittsburgh 2026: no new games; still matches cfbstats
 [team] Purdue 2026: no new games; still matches cfbstats
 [team] Rice 2026: no new games; still matches cfbstats
 [team] Rutgers 2026: no new games; still matches cfbstats
@@ -151,8 +143,7 @@ REFUSED: team-season South Florida 2026: ESPN box scores disagree with cfbstats 
 [team] Utah 2026: no new games; still matches cfbstats
 [team] Utah State 2026: no new games; still matches cfbstats
 [team] Vanderbilt 2026: no new games; still matches cfbstats
-STORED team Virginia 2026: 13 games
-[team] Virginia 2026: 13 games; matches cfbstats through 2026-12-26
+[team] Virginia 2026: no new games; still matches cfbstats
 REFUSED: team-season Virginia Tech 2026: ESPN box scores disagree with cfbstats season totals {'rush_yds': (1441, 1452)} (ESPN, cfbstats)
 [team] Virginia Tech 2026 REFUSED by validator
 [team] Wake Forest 2026: no new games; still matches cfbstats
@@ -199,9 +190,9 @@ REFUSED: team-season West Virginia 2024: ESPN box scores disagree with cfbstats 
 [team] 2024: 134 registry teams; 124 sealed, 0 collected, 10 refused by the validator, 0 failed
 [natref] 2026 qb: 43 players stored (0 game logs fetched, 43 unchanged)
 STORED natref 2026 qb: 43 players through 2026-12-26
-[natref] 2026 rb: 46 players stored (1 game logs fetched, 45 unchanged)
+[natref] 2026 rb: 46 players stored (0 game logs fetched, 46 unchanged)
 STORED natref 2026 rb: 46 players through 2026-12-26
-[natref] 2026 wr: 54 players stored (3 game logs fetched, 51 unchanged)
+[natref] 2026 wr: 54 players stored (0 game logs fetched, 54 unchanged)
 STORED natref 2026 wr: 54 players through 2026-12-26
 [natref] 2025 qb: sealed (45 players)
 [natref] 2025 rb: sealed (51 players)
@@ -211,6 +202,6 @@ STORED natref 2026 wr: 54 players through 2026-12-26
 [natref] 2024 wr: sealed (60 players)
 [cfp] committee Top 25 unchanged since Week 15 (2026-12-06); no new snapshot
 FAILED sections: none
-[team] 2026: 13 team seasons refused by the validator (new since the last run: UCF)
+[team] 2026: 13 team seasons refused by the validator
 [team] 2025: 5 team seasons refused by the validator
 [team] 2024: 10 team seasons refused by the validator
