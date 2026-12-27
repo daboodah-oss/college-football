@@ -16616,8 +16616,8 @@
       }
      ],
      "complete": false,
-     "retrieved_at": "2026-12-26T23:13+00:00",
-     "check": "not cross-checked yet: cfbstats is through 2026-12-24, ESPN's latest game is 2026-12-26",
+     "retrieved_at": "2026-12-27T19:11+00:00",
+     "check": "cfbstats season totals matched through 2026-12-26",
      "cfbstats_url": "https://cfbstats.com/2026/team/509/index.html"
     },
     "2025": {
@@ -24487,8 +24487,8 @@
       }
      ],
      "complete": false,
-     "retrieved_at": "2026-12-27T04:12+00:00",
-     "check": "not cross-checked yet: cfbstats is through 2026-12-24, ESPN's latest game is 2026-12-26",
+     "retrieved_at": "2026-12-27T19:10+00:00",
+     "check": "cfbstats season totals matched through 2026-12-26",
      "cfbstats_url": "https://cfbstats.com/2026/team/428/index.html"
     },
     "2025": {
@@ -28147,8 +28147,8 @@
       }
      ],
      "complete": false,
-     "retrieved_at": "2026-12-27T02:35+00:00",
-     "check": "not cross-checked yet: cfbstats is through 2026-12-24, ESPN's latest game is 2026-12-26",
+     "retrieved_at": "2026-12-27T19:10+00:00",
+     "check": "cfbstats season totals matched through 2026-12-26",
      "cfbstats_url": "https://cfbstats.com/2026/team/457/index.html"
     },
     "2025": {
@@ -39639,8 +39639,8 @@
       }
      ],
      "complete": false,
-     "retrieved_at": "2026-12-26T23:13+00:00",
-     "check": "not cross-checked yet: cfbstats is through 2026-12-24, ESPN's latest game is 2026-12-26",
+     "retrieved_at": "2026-12-27T19:11+00:00",
+     "check": "cfbstats season totals matched through 2026-12-26",
      "cfbstats_url": "https://cfbstats.com/2026/team/545/index.html"
     },
     "2025": {
@@ -47892,8 +47892,8 @@
       }
      ],
      "complete": false,
-     "retrieved_at": "2026-12-26T23:13+00:00",
-     "check": "not cross-checked yet: cfbstats is through 2026-12-24, ESPN's latest game is 2026-12-26",
+     "retrieved_at": "2026-12-27T19:10+00:00",
+     "check": "cfbstats season totals matched through 2026-12-26, except passing yards 3,263 in ESPN box scores vs 3,271 on cfbstats; total yards 5,825 in ESPN box scores vs 5,833 on cfbstats",
      "cfbstats_url": "https://cfbstats.com/2026/team/317/index.html"
     },
     "2025": {
@@ -48601,8 +48601,8 @@
       }
      ],
      "complete": false,
-     "retrieved_at": "2026-12-26T23:13+00:00",
-     "check": "not cross-checked yet: cfbstats is through 2026-12-24, ESPN's latest game is 2026-12-26",
+     "retrieved_at": "2026-12-27T19:11+00:00",
+     "check": "cfbstats season totals matched through 2026-12-26",
      "cfbstats_url": "https://cfbstats.com/2026/team/746/index.html"
     },
     "2025": {
@@ -51959,8 +51959,8 @@
       }
      ],
      "complete": false,
-     "retrieved_at": "2026-12-27T02:35+00:00",
-     "check": "not cross-checked yet: cfbstats is through 2026-12-24, ESPN's latest game is 2026-12-26",
+     "retrieved_at": "2026-12-27T19:10+00:00",
+     "check": "cfbstats season totals matched through 2026-12-26",
      "cfbstats_url": "https://cfbstats.com/2026/team/388/index.html"
     },
     "2025": {
@@ -60183,8 +60183,8 @@
       }
      ],
      "complete": false,
-     "retrieved_at": "2026-12-27T02:35+00:00",
-     "check": "not cross-checked yet: cfbstats is through 2026-12-24, ESPN's latest game is 2026-12-26",
+     "retrieved_at": "2026-12-27T19:10+00:00",
+     "check": "cfbstats season totals matched through 2026-12-26",
      "cfbstats_url": "https://cfbstats.com/2026/team/301/index.html"
     },
     "2025": {
@@ -65498,8 +65498,8 @@
       }
      ],
      "complete": false,
-     "retrieved_at": "2026-12-27T02:35+00:00",
-     "check": "not cross-checked yet: cfbstats is through 2026-12-24, ESPN's latest game is 2026-12-26",
+     "retrieved_at": "2026-12-27T19:10+00:00",
+     "check": "cfbstats season totals matched through 2026-12-26",
      "cfbstats_url": "https://cfbstats.com/2026/team/129/index.html"
     },
     "2025": {
@@ -88933,6 +88933,6 @@
    }
   ],
   "source_url": "https://www.espn.com/college-football/rankings",
-  "retrieved_at": "2026-12-27T04:11+00:00"
+  "retrieved_at": "2026-12-27T19:10+00:00"
  }
 }

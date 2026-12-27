@@ -1,7 +1,7 @@
 {
  "qb": {
   "season": 2026,
-  "data_through": "2026-12-24",
+  "data_through": "2026-12-26",
   "positions": [
    "QB"
   ],
@@ -115,13 +115,13 @@
      "497-1175381",
      "334-2001303",
      "315-2002032",
-     "128-2002289",
      "255-50312109",
      "671-2003256",
      "180-2000069",
      "742-50310484",
      "513-50310480",
-     "670-50207426"
+     "670-50207426",
+     "8-50311743"
     ],
     "top": [
      "415-2000040",
@@ -5639,130 +5639,6 @@
      }
     ]
    },
-   "128-2002289": {
-    "name": "Keyone Jenkins",
-    "team": "UCF",
-    "pos": "QB",
-    "line": {
-     "g": 9,
-     "att": 184,
-     "cmp": 125,
-     "yds": 1237,
-     "td": 12,
-     "int": 4
-    },
-    "url": "https://cfbstats.com/2026/player/128/2002289/passing/gamelog.html",
-    "games": [
-     {
-      "date": "2026-09-03",
-      "opp": "Bethune-Cookman",
-      "site": "H",
-      "result": "W 73-6",
-      "att": 4,
-      "cmp": 4,
-      "yds": 42,
-      "td": 1,
-      "int": 0,
-      "src_rating": 270.7
-     },
-     {
-      "date": "2026-09-12",
-      "opp": "Pittsburgh",
-      "site": "A",
-      "result": "L 7-12",
-      "att": 0,
-      "cmp": 0,
-      "yds": 0,
-      "td": 0,
-      "int": 0,
-      "src_rating": null
-     },
-     {
-      "date": "2026-09-19",
-      "opp": "Georgia State",
-      "site": "H",
-      "result": "W 44-30",
-      "att": 17,
-      "cmp": 7,
-      "yds": 86,
-      "td": 1,
-      "int": 1,
-      "src_rating": 91.33
-     },
-     {
-      "date": "2026-09-26",
-      "opp": "TCU",
-      "site": "H",
-      "result": "W 21-13",
-      "att": 20,
-      "cmp": 19,
-      "yds": 160,
-      "td": 1,
-      "int": 0,
-      "src_rating": 178.7
-     },
-     {
-      "date": "2026-10-03",
-      "opp": "Houston",
-      "site": "A",
-      "result": "L 17-27",
-      "att": 35,
-      "cmp": 23,
-      "yds": 253,
-      "td": 1,
-      "int": 1,
-      "src_rating": 130.15
-     },
-     {
-      "date": "2026-10-10",
-      "opp": "Oklahoma State",
-      "site": "A",
-      "result": "L 28-42",
-      "att": 42,
-      "cmp": 30,
-      "yds": 265,
-      "td": 4,
-      "int": 1,
-      "src_rating": 151.1
-     },
-     {
-      "date": "2026-10-24",
-      "opp": "BYU",
-      "site": "H",
-      "result": "W 39-31",
-      "att": 41,
-      "cmp": 25,
-      "yds": 293,
-      "td": 3,
-      "int": 0,
-      "src_rating": 145.16
-     },
-     {
-      "date": "2026-10-30",
-      "opp": "Baylor",
-      "site": "H",
-      "result": "L 9-41",
-      "att": 21,
-      "cmp": 14,
-      "yds": 82,
-      "td": 0,
-      "int": 1,
-      "src_rating": 89.95
-     },
-     {
-      "date": "2026-11-28",
-      "opp": "Colorado",
-      "site": "A",
-      "result": "L 28-47",
-      "att": 4,
-      "cmp": 3,
-      "yds": 56,
-      "td": 1,
-      "int": 0,
-      "src_rating": 275.1
-     }
-    ]
-   },
    "255-50312109": {
     "name": "Alberto Mendoza",
     "team": "Georgia Tech",
@@ -7193,11 +7069,11 @@
    }
   },
   "dropped": [],
-  "retrieved_at": "2026-12-27T04:12+00:00"
+  "retrieved_at": "2026-12-27T19:12+00:00"
  },
  "rb": {
   "season": 2026,
-  "data_through": "2026-12-24",
+  "data_through": "2026-12-26",
   "positions": [
    "RB"
   ],
@@ -7277,11 +7153,11 @@
      "156-1182198",
      "257-50312099",
      "419-1186917",
-     "509-1177828",
      "700-50257165",
      "367-50304348",
      "670-1180411",
      "367-2002330",
+     "388-50286643",
      "718-1174715",
      "497-2001366",
      "749-50287768",
@@ -12008,128 +11884,6 @@
      }
     ]
    },
-   "509-1177828": {
-    "name": "Joseph Himon II",
-    "team": "Northwestern",
-    "pos": "RB",
-    "line": {
-     "g": 12,
-     "att": 63,
-     "yds": 442,
-     "td": 3
-    },
-    "url": "https://cfbstats.com/2026/player/509/1177828/rushing/gamelog.html",
-    "games": [
-     {
-      "date": "2026-09-05",
-      "opp": "South Dakota State",
-      "site": "H",
-      "result": "W 34-18",
-      "att": 4,
-      "yds": 87,
-      "td": 1
-     },
-     {
-      "date": "2026-09-19",
-      "opp": "Colorado",
-      "site": "H",
-      "result": "W 41-7",
-      "att": 4,
-      "yds": 28,
-      "td": 0
-     },
-     {
-      "date": "2026-09-25",
-      "opp": "Indiana",
-      "site": "A",
-      "result": "L 23-29",
-      "att": 2,
-      "yds": 0,
-      "td": 0
-     },
-     {
-      "date": "2026-10-02",
-      "opp": "Penn State",
-      "site": "H",
-      "result": "W 34-13",
-      "att": 10,
-      "yds": 162,
-      "td": 2
-     },
-     {
-      "date": "2026-10-10",
-      "opp": "Ball State",
-      "site": "H",
-      "result": "W 45-14",
-      "att": 3,
-      "yds": 42,
-      "td": 0
-     },
-     {
-      "date": "2026-10-17",
-      "opp": "Michigan State",
-      "site": "A",
-      "result": "W 24-21",
-      "att": 7,
-      "yds": 27,
-      "td": 0
-     },
-     {
-      "date": "2026-10-24",
-      "opp": "Rutgers",
-      "site": "H",
-      "result": "W 42-14",
-      "att": 8,
-      "yds": 25,
-      "td": 0
-     },
-     {
-      "date": "2026-10-31",
-      "opp": "Oregon",
-      "site": "A",
-      "result": "L 26-34",
-      "att": 5,
-      "yds": 13,
-      "td": 0
-     },
-     {
-      "date": "2026-11-07",
-      "opp": "Iowa",
-      "site": "H",
-      "result": "L 10-24",
-      "att": 6,
-      "yds": 27,
-      "td": 0
-     },
-     {
-      "date": "2026-11-14",
-      "opp": "Ohio State",
-      "site": "A",
-      "result": "L 19-28",
-      "att": 5,
-      "yds": 12,
-      "td": 0
-     },
-     {
-      "date": "2026-11-21",
-      "opp": "Minnesota",
-      "site": "A",
-      "result": "L 17-20",
-      "att": 6,
-      "yds": 18,
-      "td": 0
-     },
-     {
-      "date": "2026-11-28",
-      "opp": "Illinois",
-      "site": "H",
-      "result": "W 31-17",
-      "att": 3,
-      "yds": 1,
-      "td": 0
-     }
-    ]
-   },
    "367-50304348": {
     "name": "Isaac Brown",
     "team": "Louisville",
@@ -12362,6 +12116,137 @@
       "att": 10,
       "yds": 47,
       "td": 0
+     }
+    ]
+   },
+   "388-50286643": {
+    "name": "TJ Lester",
+    "team": "Marshall",
+    "pos": "RB",
+    "line": {
+     "g": 13,
+     "att": 76,
+     "yds": 515,
+     "td": 9
+    },
+    "url": "https://cfbstats.com/2026/player/388/50286643/rushing/gamelog.html",
+    "games": [
+     {
+      "date": "2026-09-05",
+      "opp": "Penn State",
+      "site": "A",
+      "result": "L 0-45",
+      "att": 2,
+      "yds": 6,
+      "td": 0
+     },
+     {
+      "date": "2026-09-12",
+      "opp": "Middle Tennessee State",
+      "site": "H",
+      "result": "W 28-26",
+      "att": 4,
+      "yds": 6,
+      "td": 1
+     },
+     {
+      "date": "2026-09-19",
+      "opp": "Missouri State",
+      "site": "A",
+      "result": "W 30-24",
+      "att": 4,
+      "yds": 27,
+      "td": 0
+     },
+     {
+      "date": "2026-09-26",
+      "opp": "Gardner-Webb",
+      "site": "H",
+      "result": "W 36-35",
+      "att": 7,
+      "yds": 43,
+      "td": 0
+     },
+     {
+      "date": "2026-10-03",
+      "opp": "James Madison",
+      "site": "A",
+      "result": "L 17-45",
+      "att": 5,
+      "yds": 25,
+      "td": 1
+     },
+     {
+      "date": "2026-10-10",
+      "opp": "Coastal Carolina",
+      "site": "H",
+      "result": "L 21-27",
+      "att": 4,
+      "yds": 22,
+      "td": 0
+     },
+     {
+      "date": "2026-10-20",
+      "opp": "South Alabama",
+      "site": "H",
+      "result": "W 20-13",
+      "att": 2,
+      "yds": 4,
+      "td": 0
+     },
+     {
+      "date": "2026-10-31",
+      "opp": "Old Dominion",
+      "site": "A",
+      "result": "W 36-23",
+      "att": 8,
+      "yds": 76,
+      "td": 2
+     },
+     {
+      "date": "2026-11-07",
+      "opp": "Georgia Southern",
+      "site": "A",
+      "result": "L 13-49",
+      "att": 8,
+      "yds": 31,
+      "td": 0
+     },
+     {
+      "date": "2026-11-14",
+      "opp": "Appalachian State",
+      "site": "H",
+      "result": "L 16-20",
+      "att": 3,
+      "yds": 5,
+      "td": 1
+     },
+     {
+      "date": "2026-11-21",
+      "opp": "Georgia State",
+      "site": "H",
+      "result": "W 28-27",
+      "att": 3,
+      "yds": 36,
+      "td": 0
+     },
+     {
+      "date": "2026-11-28",
+      "opp": "Louisiana-Monroe",
+      "site": "A",
+      "result": "W 27-17",
+      "att": 16,
+      "yds": 104,
+      "td": 1
+     },
+     {
+      "date": "2026-12-26",
+      "opp": "Central Michigan",
+      "site": "N",
+      "result": "W 41-24",
+      "att": 10,
+      "yds": 130,
+      "td": 3
      }
     ]
    },
@@ -13072,11 +12957,11 @@
    }
   },
   "dropped": [],
-  "retrieved_at": "2026-12-27T04:13+00:00"
+  "retrieved_at": "2026-12-27T19:12+00:00"
  },
  "wr": {
   "season": 2026,
-  "data_through": "2026-12-24",
+  "data_through": "2026-12-26",
   "positions": [
    "WR",
    "TE"
@@ -13096,6 +12981,7 @@
      "66-50295279",
      "301-2001442",
      "229-2001308",
+     "457-50312206",
      "756-50311945",
      "664-1237776",
      "229-1178330",
@@ -13103,8 +12989,7 @@
      "732-1179712",
      "736-2000820",
      "157-50292529",
-     "434-2002189",
-     "719-1127323"
+     "434-2002189"
     ],
     "top": [
      "528-50341534",
@@ -13130,12 +13015,12 @@
      "719-1127323",
      "107-2003289",
      "28-2000413",
+     "457-50312206",
      "688-1127550",
      "434-2002189",
      "253-1179842",
      "66-50295279",
-     "430-2002349",
-     "742-1202486"
+     "430-2002349"
     ],
     "top": [
      "415-50304358",
@@ -13161,12 +13046,12 @@
      "669-1238956",
      "29-50258780",
      "521-1178652",
+     "128-2002820",
      "288-2002206",
      "709-2002016",
      "434-50304512",
      "306-50312177",
-     "688-1127550",
-     "749-2000598"
+     "688-1127550"
     ],
     "top": [
      "518-50312218",
@@ -13224,11 +13109,11 @@
      "736-2000820",
      "157-50292529",
      "434-2002189",
+     "457-50312206",
      "756-50311945",
      "29-50258780",
      "497-2002927",
-     "732-1179712",
-     "457-50312206"
+     "732-1179712"
     ],
     "top": [
      "518-50312218",
@@ -14608,6 +14493,137 @@
      }
     ]
    },
+   "457-50312206": {
+    "name": "Jordan Shipp",
+    "team": "North Carolina",
+    "pos": "WR",
+    "line": {
+     "g": 13,
+     "rec": 82,
+     "yds": 1129,
+     "td": 7
+    },
+    "url": "https://cfbstats.com/2026/player/457/50312206/receiving/gamelog.html",
+    "games": [
+     {
+      "date": "2026-08-29",
+      "opp": "TCU",
+      "site": "N",
+      "result": "W 15-10",
+      "rec": 5,
+      "yds": 71,
+      "td": 0
+     },
+     {
+      "date": "2026-09-12",
+      "opp": "East Tennessee State",
+      "site": "H",
+      "result": "W 35-3",
+      "rec": 2,
+      "yds": 25,
+      "td": 0
+     },
+     {
+      "date": "2026-09-19",
+      "opp": "Clemson",
+      "site": "A",
+      "result": "L 20-28",
+      "rec": 6,
+      "yds": 68,
+      "td": 0
+     },
+     {
+      "date": "2026-10-03",
+      "opp": "Notre Dame",
+      "site": "H",
+      "result": "L 26-37",
+      "rec": 7,
+      "yds": 109,
+      "td": 0
+     },
+     {
+      "date": "2026-10-10",
+      "opp": "Pittsburgh",
+      "site": "A",
+      "result": "W 21-17",
+      "rec": 6,
+      "yds": 93,
+      "td": 0
+     },
+     {
+      "date": "2026-10-17",
+      "opp": "Duke",
+      "site": "A",
+      "result": "W 24-20",
+      "rec": 7,
+      "yds": 75,
+      "td": 1
+     },
+     {
+      "date": "2026-10-24",
+      "opp": "Syracuse",
+      "site": "H",
+      "result": "L 30-31",
+      "rec": 8,
+      "yds": 102,
+      "td": 1
+     },
+     {
+      "date": "2026-10-31",
+      "opp": "Miami (FL)",
+      "site": "H",
+      "result": "L 35-38",
+      "rec": 4,
+      "yds": 44,
+      "td": 1
+     },
+     {
+      "date": "2026-11-07",
+      "opp": "Connecticut",
+      "site": "A",
+      "result": "W 38-21",
+      "rec": 5,
+      "yds": 55,
+      "td": 1
+     },
+     {
+      "date": "2026-11-14",
+      "opp": "Louisville",
+      "site": "H",
+      "result": "L 14-16",
+      "rec": 7,
+      "yds": 61,
+      "td": 0
+     },
+     {
+      "date": "2026-11-21",
+      "opp": "Virginia",
+      "site": "A",
+      "result": "L 24-41",
+      "rec": 9,
+      "yds": 149,
+      "td": 0
+     },
+     {
+      "date": "2026-11-28",
+      "opp": "NC State",
+      "site": "H",
+      "result": "W 35-6",
+      "rec": 8,
+      "yds": 158,
+      "td": 2
+     },
+     {
+      "date": "2026-12-26",
+      "opp": "Illinois",
+      "site": "N",
+      "result": "L 14-35",
+      "rec": 8,
+      "yds": 119,
+      "td": 1
+     }
+    ]
+   },
    "756-50311945": {
     "name": "Chris Lawson",
     "team": "Washington",
@@ -15611,137 +15627,6 @@
      }
     ]
    },
-   "719-1127323": {
-    "name": "Oran Singleton Jr.",
-    "team": "Tulsa",
-    "pos": "WR",
-    "line": {
-     "g": 13,
-     "rec": 84,
-     "yds": 1037,
-     "td": 11
-    },
-    "url": "https://cfbstats.com/2026/player/719/1127323/receiving/gamelog.html",
-    "games": [
-     {
-      "date": "2026-09-05",
-      "opp": "Oklahoma State",
-      "site": "H",
-      "result": "W 24-10",
-      "rec": 4,
-      "yds": 99,
-      "td": 1
-     },
-     {
-      "date": "2026-09-12",
-      "opp": "Sam Houston State",
-      "site": "A",
-      "result": "W 23-17",
-      "rec": 3,
-      "yds": 26,
-      "td": 0
-     },
-     {
-      "date": "2026-09-19",
-      "opp": "East Texas A&M",
-      "site": "H",
-      "result": "W 42-0",
-      "rec": 2,
-      "yds": 38,
-      "td": 1
-     },
-     {
-      "date": "2026-09-26",
-      "opp": "Arkansas",
-      "site": "A",
-      "result": "L 6-34",
-      "rec": 6,
-      "yds": 39,
-      "td": 0
-     },
-     {
-      "date": "2026-10-01",
-      "opp": "North Texas",
-      "site": "H",
-      "result": "L 44-45",
-      "rec": 11,
-      "yds": 104,
-      "td": 0
-     },
-     {
-      "date": "2026-10-10",
-      "opp": "Navy",
-      "site": "A",
-      "result": "L 26-34",
-      "rec": 6,
-      "yds": 79,
-      "td": 1
-     },
-     {
-      "date": "2026-10-17",
-      "opp": "Rice",
-      "site": "A",
-      "result": "W 38-17",
-      "rec": 7,
-      "yds": 87,
-      "td": 1
-     },
-     {
-      "date": "2026-10-23",
-      "opp": "Army",
-      "site": "H",
-      "result": "L 35-38",
-      "rec": 5,
-      "yds": 61,
-      "td": 0
-     },
-     {
-      "date": "2026-11-07",
-      "opp": "Tulane",
-      "site": "A",
-      "result": "W 60-10",
-      "rec": 13,
-      "yds": 177,
-      "td": 3
-     },
-     {
-      "date": "2026-11-14",
-      "opp": "Florida Atlantic",
-      "site": "H",
-      "result": "W 38-21",
-      "rec": 7,
-      "yds": 63,
-      "td": 0
-     },
-     {
-      "date": "2026-11-21",
-      "opp": "Charlotte",
-      "site": "H",
-      "result": "W 42-14",
-      "rec": 7,
-      "yds": 116,
-      "td": 3
-     },
-     {
-      "date": "2026-11-27",
-      "opp": "UTSA",
-      "site": "A",
-      "result": "L 22-28",
-      "rec": 7,
-      "yds": 60,
-      "td": 0
-     },
-     {
-      "date": "2026-12-15",
-      "opp": "Kennesaw State",
-      "site": "N",
-      "result": "W 29-23",
-      "rec": 6,
-      "yds": 88,
-      "td": 1
-     }
-    ]
-   },
    "503-1188575": {
     "name": "DeAree Rogers",
     "team": "N Illinois",
@@ -16248,6 +16133,137 @@
      }
     ]
    },
+   "719-1127323": {
+    "name": "Oran Singleton Jr.",
+    "team": "Tulsa",
+    "pos": "WR",
+    "line": {
+     "g": 13,
+     "rec": 84,
+     "yds": 1037,
+     "td": 11
+    },
+    "url": "https://cfbstats.com/2026/player/719/1127323/receiving/gamelog.html",
+    "games": [
+     {
+      "date": "2026-09-05",
+      "opp": "Oklahoma State",
+      "site": "H",
+      "result": "W 24-10",
+      "rec": 4,
+      "yds": 99,
+      "td": 1
+     },
+     {
+      "date": "2026-09-12",
+      "opp": "Sam Houston State",
+      "site": "A",
+      "result": "W 23-17",
+      "rec": 3,
+      "yds": 26,
+      "td": 0
+     },
+     {
+      "date": "2026-09-19",
+      "opp": "East Texas A&M",
+      "site": "H",
+      "result": "W 42-0",
+      "rec": 2,
+      "yds": 38,
+      "td": 1
+     },
+     {
+      "date": "2026-09-26",
+      "opp": "Arkansas",
+      "site": "A",
+      "result": "L 6-34",
+      "rec": 6,
+      "yds": 39,
+      "td": 0
+     },
+     {
+      "date": "2026-10-01",
+      "opp": "North Texas",
+      "site": "H",
+      "result": "L 44-45",
+      "rec": 11,
+      "yds": 104,
+      "td": 0
+     },
+     {
+      "date": "2026-10-10",
+      "opp": "Navy",
+      "site": "A",
+      "result": "L 26-34",
+      "rec": 6,
+      "yds": 79,
+      "td": 1
+     },
+     {
+      "date": "2026-10-17",
+      "opp": "Rice",
+      "site": "A",
+      "result": "W 38-17",
+      "rec": 7,
+      "yds": 87,
+      "td": 1
+     },
+     {
+      "date": "2026-10-23",
+      "opp": "Army",
+      "site": "H",
+      "result": "L 35-38",
+      "rec": 5,
+      "yds": 61,
+      "td": 0
+     },
+     {
+      "date": "2026-11-07",
+      "opp": "Tulane",
+      "site": "A",
+      "result": "W 60-10",
+      "rec": 13,
+      "yds": 177,
+      "td": 3
+     },
+     {
+      "date": "2026-11-14",
+      "opp": "Florida Atlantic",
+      "site": "H",
+      "result": "W 38-21",
+      "rec": 7,
+      "yds": 63,
+      "td": 0
+     },
+     {
+      "date": "2026-11-21",
+      "opp": "Charlotte",
+      "site": "H",
+      "result": "W 42-14",
+      "rec": 7,
+      "yds": 116,
+      "td": 3
+     },
+     {
+      "date": "2026-11-27",
+      "opp": "UTSA",
+      "site": "A",
+      "result": "L 22-28",
+      "rec": 7,
+      "yds": 60,
+      "td": 0
+     },
+     {
+      "date": "2026-12-15",
+      "opp": "Kennesaw State",
+      "site": "N",
+      "result": "W 29-23",
+      "rec": 6,
+      "yds": 88,
+      "td": 1
+     }
+    ]
+   },
    "107-2003289": {
     "name": "Chase Hendricks",
     "team": "California",
@@ -16629,128 +16645,6 @@
       "rec": 5,
       "yds": 15,
       "td": 0
-     }
-    ]
-   },
-   "742-1202486": {
-    "name": "Que'Sean Brown",
-    "team": "Virginia Tech",
-    "pos": "WR",
-    "line": {
-     "g": 12,
-     "rec": 78,
-     "yds": 939,
-     "td": 6
-    },
-    "url": "https://cfbstats.com/2026/player/742/1202486/receiving/gamelog.html",
-    "games": [
-     {
-      "date": "2026-09-05",
-      "opp": "VMI",
-      "site": "H",
-      "result": "W 73-3",
-      "rec": 6,
-      "yds": 109,
-      "td": 1
-     },
-     {
-      "date": "2026-09-12",
-      "opp": "Old Dominion",
-      "site": "H",
-      "result": "W 44-21",
-      "rec": 7,
-      "yds": 41,
-      "td": 0
-     },
-     {
-      "date": "2026-09-19",
-      "opp": "Maryland",
-      "site": "A",
-      "result": "W 35-26",
-      "rec": 5,
-      "yds": 23,
-      "td": 0
-     },
-     {
-      "date": "2026-09-26",
-      "opp": "Boston College",
-      "site": "A",
-      "result": "W 21-14",
-      "rec": 8,
-      "yds": 51,
-      "td": 0
-     },
-     {
-      "date": "2026-10-02",
-      "opp": "Pittsburgh",
-      "site": "H",
-      "result": "L 33-35",
-      "rec": 7,
-      "yds": 147,
-      "td": 1
-     },
-     {
-      "date": "2026-10-10",
-      "opp": "California",
-      "site": "A",
-      "result": "L 20-25",
-      "rec": 7,
-      "yds": 63,
-      "td": 0
-     },
-     {
-      "date": "2026-10-17",
-      "opp": "Georgia Tech",
-      "site": "H",
-      "result": "W 34-24",
-      "rec": 6,
-      "yds": 182,
-      "td": 1
-     },
-     {
-      "date": "2026-10-24",
-      "opp": "Clemson",
-      "site": "A",
-      "result": "W 20-16",
-      "rec": 5,
-      "yds": 69,
-      "td": 0
-     },
-     {
-      "date": "2026-11-06",
-      "opp": "SMU",
-      "site": "A",
-      "result": "L 28-51",
-      "rec": 9,
-      "yds": 37,
-      "td": 1
-     },
-     {
-      "date": "2026-11-14",
-      "opp": "Stanford",
-      "site": "H",
-      "result": "L 22-40",
-      "rec": 6,
-      "yds": 71,
-      "td": 1
-     },
-     {
-      "date": "2026-11-21",
-      "opp": "Miami (FL)",
-      "site": "A",
-      "result": "L 20-28",
-      "rec": 7,
-      "yds": 94,
-      "td": 0
-     },
-     {
-      "date": "2026-11-28",
-      "opp": "Virginia",
-      "site": "H",
-      "result": "L 13-37",
-      "rec": 5,
-      "yds": 52,
-      "td": 1
      }
     ]
    },
@@ -17257,6 +17151,137 @@
       "rec": 3,
       "yds": 39,
       "td": 0
+     }
+    ]
+   },
+   "128-2002820": {
+    "name": "Josh Derry",
+    "team": "UCF",
+    "pos": "WR",
+    "line": {
+     "g": 13,
+     "rec": 66,
+     "yds": 1032,
+     "td": 10
+    },
+    "url": "https://cfbstats.com/2026/player/128/2002820/receiving/gamelog.html",
+    "games": [
+     {
+      "date": "2026-09-03",
+      "opp": "Bethune-Cookman",
+      "site": "H",
+      "result": "W 73-6",
+      "rec": 3,
+      "yds": 45,
+      "td": 0
+     },
+     {
+      "date": "2026-09-12",
+      "opp": "Pittsburgh",
+      "site": "A",
+      "result": "L 7-12",
+      "rec": 2,
+      "yds": 9,
+      "td": 0
+     },
+     {
+      "date": "2026-09-19",
+      "opp": "Georgia State",
+      "site": "H",
+      "result": "W 44-30",
+      "rec": 2,
+      "yds": 24,
+      "td": 0
+     },
+     {
+      "date": "2026-09-26",
+      "opp": "TCU",
+      "site": "H",
+      "result": "W 21-13",
+      "rec": 3,
+      "yds": 41,
+      "td": 0
+     },
+     {
+      "date": "2026-10-03",
+      "opp": "Houston",
+      "site": "A",
+      "result": "L 17-27",
+      "rec": 7,
+      "yds": 101,
+      "td": 1
+     },
+     {
+      "date": "2026-10-10",
+      "opp": "Oklahoma State",
+      "site": "A",
+      "result": "L 28-42",
+      "rec": 11,
+      "yds": 84,
+      "td": 1
+     },
+     {
+      "date": "2026-10-24",
+      "opp": "BYU",
+      "site": "H",
+      "result": "W 39-31",
+      "rec": 6,
+      "yds": 54,
+      "td": 1
+     },
+     {
+      "date": "2026-10-30",
+      "opp": "Baylor",
+      "site": "H",
+      "result": "L 9-41",
+      "rec": 3,
+      "yds": 70,
+      "td": 0
+     },
+     {
+      "date": "2026-11-07",
+      "opp": "Kansas",
+      "site": "A",
+      "result": "W 33-32",
+      "rec": 8,
+      "yds": 143,
+      "td": 1
+     },
+     {
+      "date": "2026-11-14",
+      "opp": "Arizona State",
+      "site": "H",
+      "result": "L 13-26",
+      "rec": 7,
+      "yds": 137,
+      "td": 0
+     },
+     {
+      "date": "2026-11-20",
+      "opp": "Iowa State",
+      "site": "H",
+      "result": "W 48-17",
+      "rec": 4,
+      "yds": 125,
+      "td": 3
+     },
+     {
+      "date": "2026-11-28",
+      "opp": "Colorado",
+      "site": "A",
+      "result": "L 28-47",
+      "rec": 5,
+      "yds": 114,
+      "td": 2
+     },
+     {
+      "date": "2026-12-26",
+      "opp": "Minnesota",
+      "site": "N",
+      "result": "W 24-3",
+      "rec": 5,
+      "yds": 85,
+      "td": 1
      }
     ]
    },
@@ -18801,7 +18826,7 @@
     "team": "Pittsburgh",
     "pos": "WR",
     "line": {
-     "g": 12,
+     "g": 13,
      "rec": 39,
      "yds": 760,
      "td": 6
@@ -18914,6 +18939,15 @@
       "result": "L 17-41",
       "rec": 1,
       "yds": 10,
+      "td": 0
+     },
+     {
+      "date": "2026-12-26",
+      "opp": "James Madison",
+      "site": "N",
+      "result": "L 17-31",
+      "rec": 0,
+      "yds": 0,
       "td": 0
      }
     ]
@@ -19866,131 +19900,9 @@
       "td": 0
      }
     ]
-   },
-   "457-50312206": {
-    "name": "Jordan Shipp",
-    "team": "North Carolina",
-    "pos": "WR",
-    "line": {
-     "g": 12,
-     "rec": 74,
-     "yds": 1010,
-     "td": 6
-    },
-    "url": "https://cfbstats.com/2026/player/457/50312206/receiving/gamelog.html",
-    "games": [
-     {
-      "date": "2026-08-29",
-      "opp": "TCU",
-      "site": "N",
-      "result": "W 15-10",
-      "rec": 5,
-      "yds": 71,
-      "td": 0
-     },
-     {
-      "date": "2026-09-12",
-      "opp": "East Tennessee State",
-      "site": "H",
-      "result": "W 35-3",
-      "rec": 2,
-      "yds": 25,
-      "td": 0
-     },
-     {
-      "date": "2026-09-19",
-      "opp": "Clemson",
-      "site": "A",
-      "result": "L 20-28",
-      "rec": 6,
-      "yds": 68,
-      "td": 0
-     },
-     {
-      "date": "2026-10-03",
-      "opp": "Notre Dame",
-      "site": "H",
-      "result": "L 26-37",
-      "rec": 7,
-      "yds": 109,
-      "td": 0
-     },
-     {
-      "date": "2026-10-10",
-      "opp": "Pittsburgh",
-      "site": "A",
-      "result": "W 21-17",
-      "rec": 6,
-      "yds": 93,
-      "td": 0
-     },
-     {
-      "date": "2026-10-17",
-      "opp": "Duke",
-      "site": "A",
-      "result": "W 24-20",
-      "rec": 7,
-      "yds": 75,
-      "td": 1
-     },
-     {
-      "date": "2026-10-24",
-      "opp": "Syracuse",
-      "site": "H",
-      "result": "L 30-31",
-      "rec": 8,
-      "yds": 102,
-      "td": 1
-     },
-     {
-      "date": "2026-10-31",
-      "opp": "Miami (FL)",
-      "site": "H",
-      "result": "L 35-38",
-      "rec": 4,
-      "yds": 44,
-      "td": 1
-     },
-     {
-      "date": "2026-11-07",
-      "opp": "Connecticut",
-      "site": "A",
-      "result": "W 38-21",
-      "rec": 5,
-      "yds": 55,
-      "td": 1
-     },
-     {
-      "date": "2026-11-14",
-      "opp": "Louisville",
-      "site": "H",
-      "result": "L 14-16",
-      "rec": 7,
-      "yds": 61,
-      "td": 0
-     },
-     {
-      "date": "2026-11-21",
-      "opp": "Virginia",
-      "site": "A",
-      "result": "L 24-41",
-      "rec": 9,
-      "yds": 149,
-      "td": 0
-     },
-     {
-      "date": "2026-11-28",
-      "opp": "NC State",
-      "site": "H",
-      "result": "W 35-6",
-      "rec": 8,
-      "yds": 158,
-      "td": 2
-     }
-    ]
    }
   },
   "dropped": [],
-  "retrieved_at": "2026-12-27T04:13+00:00"
+  "retrieved_at": "2026-12-27T19:12+00:00"
  }
 }

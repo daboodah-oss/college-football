@@ -1,5 +1,5 @@
 {
- "at": "2026-12-26T23:13-05:00",
+ "at": "2026-12-27T14:12-05:00",
  "failed": [],
  "refused": {
   "2026": [
@@ -14,15 +14,40 @@
    "Ohio",
    "SMU",
    "South Florida",
+   "UCF",
    "Virginia Tech"
+  ],
+  "2025": [
+   "Army",
+   "East Carolina",
+   "NC State",
+   "Navy",
+   "UL Monroe"
+  ],
+  "2024": [
+   "Arizona",
+   "Central Michigan",
+   "Louisiana Tech",
+   "Middle Tennessee",
+   "Northwestern",
+   "Old Dominion",
+   "San Jos\u00e9 State",
+   "Toledo",
+   "UTSA",
+   "West Virginia"
   ]
  },
  "registry_teams": {
-  "2026": 138
+  "2026": 138,
+  "2025": 136,
+  "2024": 134
  },
- "new_refusals": {},
+ "new_refusals": {
+  "2026": [
+   "UCF"
+  ]
+ },
  "log": [
-  "quick check: new final 2026-12-26 Minnesota Golden Gophers at UCF Knights",
   "[registry] 2026: 138 teams on the cfbstats index, 138 joined to ESPN ids",
   "[team] Arizona State 2026 REFUSED by validator",
   "[team] Coastal Carolina 2026 REFUSED by validator",
@@ -34,15 +59,36 @@
   "[team] Navy 2026 REFUSED by validator",
   "[team] Ohio 2026 REFUSED by validator",
   "[team] SMU 2026 REFUSED by validator",
+  "[team] UCF 2026 REFUSED by validator",
   "[team] South Florida 2026 REFUSED by validator",
   "[team] Virginia Tech 2026 REFUSED by validator",
-  "[team] 2026: 138 registry teams; 0 sealed, 126 collected, 12 refused by the validator, 0 failed",
-  "[natref] 2026 qb: 44 players stored (0 game logs fetched, 44 unchanged)",
-  "[natref] 2026 rb: 46 players stored (0 game logs fetched, 46 unchanged)",
-  "[natref] 2026 wr: 54 players stored (0 game logs fetched, 54 unchanged)",
+  "[team] 2026: 138 registry teams; 0 sealed, 125 collected, 13 refused by the validator, 0 failed",
+  "[team] Army 2025 REFUSED by validator",
+  "[team] East Carolina 2025 REFUSED by validator",
+  "[team] UL Monroe 2025 REFUSED by validator",
+  "[team] NC State 2025 REFUSED by validator",
+  "[team] Navy 2025 REFUSED by validator",
+  "[team] 2025: 136 registry teams; 131 sealed, 0 collected, 5 refused by the validator, 0 failed",
+  "[team] Arizona 2024 REFUSED by validator",
+  "[team] Central Michigan 2024 REFUSED by validator",
+  "[team] Louisiana Tech 2024 REFUSED by validator",
+  "[team] Middle Tennessee 2024 REFUSED by validator",
+  "[team] Northwestern 2024 REFUSED by validator",
+  "[team] Old Dominion 2024 REFUSED by validator",
+  "[team] San Jos\u00e9 State 2024 REFUSED by validator",
+  "[team] box 2024-12-26 Pittsburgh (event 401677180, team 2649): ESPN totalYards 416 != rushing 80 + passing 351; player lines agree with the components, total stored as 431",
+  "[team] Toledo 2024 REFUSED by validator",
+  "[team] UTSA 2024 REFUSED by validator",
+  "[team] West Virginia 2024 REFUSED by validator",
+  "[team] 2024: 134 registry teams; 124 sealed, 0 collected, 10 refused by the validator, 0 failed",
+  "[natref] 2026 qb: 43 players stored (0 game logs fetched, 43 unchanged)",
+  "[natref] 2026 rb: 46 players stored (1 game logs fetched, 45 unchanged)",
+  "[natref] 2026 wr: 54 players stored (3 game logs fetched, 51 unchanged)",
   "[cfp] committee Top 25 unchanged since Week 15 (2026-12-06); no new snapshot",
   "FAILED sections: none",
-  "[team] 2026: 12 team seasons refused by the validator"
+  "[team] 2026: 13 team seasons refused by the validator (new since the last run: UCF)",
+  "[team] 2025: 5 team seasons refused by the validator",
+  "[team] 2024: 10 team seasons refused by the validator"
  ],
  "finals_seen": [
   "401856634",
