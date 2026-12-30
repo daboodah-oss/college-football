@@ -7,16 +7,13 @@ STORED AP Top 25 2026-12-06 1 Georgia, 2 Utah, 3 Notre Dame, 4 Wake Forest, 5 Te
 [team] Akron 2026: no new games; still matches cfbstats
 [team] Alabama 2026: no new games; still matches cfbstats
 [team] App State 2026: no new games; still matches cfbstats
-STORED team Arizona 2026: 13 games
-[team] Arizona 2026: 13 games; matches cfbstats through 2026-12-29
+[team] Arizona 2026: no new games; still matches cfbstats
 REFUSED: team-season Arizona State 2026: ESPN box scores disagree with cfbstats season totals {'rush_yds': (1776, 1760)} (ESPN, cfbstats)
 [team] Arizona State 2026 REFUSED by validator
 [team] Arkansas 2026: no new games; still matches cfbstats
 [team] Arkansas State 2026: no new games; still matches cfbstats
-STORED team Army 2026: 13 games
-[team] Army 2026: 13 games; matches cfbstats through 2026-12-29
-STORED team Auburn 2026: 13 games
-[team] Auburn 2026: 13 games; not cross-checked yet: cfbstats is through 2026-12-29, ESPN's latest game is 2026-12-30
+[team] Army 2026: no new games; still matches cfbstats
+[team] Auburn 2026: unchanged (not cross-checked yet: cfbstats is through 2026-12-29, ESPN's latest game is 2026-12-30)
 [team] BYU 2026: no new games; still matches cfbstats
 [team] Ball State 2026: no new games; still matches cfbstats
 [team] Baylor 2026: no new games; still matches cfbstats
@@ -28,8 +25,7 @@ STORED team Auburn 2026: 13 games
 [team] Central Michigan 2026: no new games; still matches cfbstats
 [team] Charlotte 2026: no new games; still matches cfbstats
 [team] Cincinnati 2026: no new games; still matches cfbstats
-STORED team Clemson 2026: 13 games
-[team] Clemson 2026: 13 games; matches cfbstats through 2026-12-29
+[team] Clemson 2026: no new games; still matches cfbstats
 REFUSED: team-season Coastal Carolina 2026: ESPN box scores disagree with cfbstats season totals {'rush_yds': (1365, 1355)} (ESPN, cfbstats)
 [team] Coastal Carolina 2026 REFUSED by validator
 REFUSED: team-season Colorado 2026: ESPN box scores disagree with cfbstats season totals {'rush_yds': (1860, 1848)} (ESPN, cfbstats)
@@ -39,10 +35,8 @@ REFUSED: team-season Colorado State 2026: ESPN box scores disagree with cfbstats
 [team] UConn 2026: no new games; still matches cfbstats
 REFUSED: team-season Delaware 2026: ESPN box scores disagree with cfbstats season totals {'rush_yds': (1325, 1314)} (ESPN, cfbstats)
 [team] Delaware 2026 REFUSED by validator
-STORED team Duke 2026: 13 games
-[team] Duke 2026: 13 games; matches cfbstats through 2026-12-29
-STORED team East Carolina 2026: 13 games
-[team] East Carolina 2026: 13 games; matches cfbstats through 2026-12-29
+[team] Duke 2026: no new games; still matches cfbstats
+[team] East Carolina 2026: no new games; still matches cfbstats
 [team] Eastern Michigan 2026: no new games; still matches cfbstats
 REFUSED: team-season Florida International 2026: ESPN box scores disagree with cfbstats season totals {'rush_yds': (1583, 1567), 'pass_yds': (2927, 2943)} (ESPN, cfbstats)
 [team] Florida International 2026 REFUSED by validator
@@ -55,8 +49,7 @@ REFUSED: team-season Florida International 2026: ESPN box scores disagree with c
 [team] Georgia State 2026: no new games; still matches cfbstats
 [team] Georgia Tech 2026: no new games; still matches cfbstats
 [team] Hawai'i 2026: no new games; still matches cfbstats
-STORED team Houston 2026: 13 games
-[team] Houston 2026: 13 games; matches cfbstats through 2026-12-29
+[team] Houston 2026: no new games; still matches cfbstats
 [team] Illinois 2026: no new games; still matches cfbstats
 [team] Indiana 2026: no new games; still matches cfbstats
 [team] Iowa 2026: no new games; still matches cfbstats
@@ -73,8 +66,7 @@ STORED team Houston 2026: 13 games
 [team] Louisiana 2026: no new games; still matches cfbstats
 [team] Louisiana Tech 2026: no new games; still matches cfbstats
 [team] UL Monroe 2026: no new games; still matches cfbstats
-STORED team Louisville 2026: 13 games
-[team] Louisville 2026: 13 games; not cross-checked yet: cfbstats is through 2026-12-29, ESPN's latest game is 2026-12-30
+[team] Louisville 2026: unchanged (not cross-checked yet: cfbstats is through 2026-12-29, ESPN's latest game is 2026-12-30)
 [team] Marshall 2026: no new games; still matches cfbstats
 [team] Maryland 2026: no new games; still matches cfbstats
 [team] Massachusetts 2026: no new games; still matches cfbstats
@@ -106,12 +98,10 @@ REFUSED: team-season Ohio 2026: ESPN box scores disagree with cfbstats season to
 [team] Ohio 2026 REFUSED by validator
 [team] Ohio State 2026: no new games; still matches cfbstats
 [team] Oklahoma 2026: no new games; still matches cfbstats
-STORED team Oklahoma State 2026: 13 games
-[team] Oklahoma State 2026: 13 games; matches cfbstats through 2026-12-29
+[team] Oklahoma State 2026: no new games; still matches cfbstats
 [team] Old Dominion 2026: no new games; still matches cfbstats
 [team] Ole Miss 2026: no new games; still matches cfbstats
-STORED team Oregon 2026: 13 games
-[team] Oregon 2026: 13 games; matches cfbstats through 2026-12-29
+[team] Oregon 2026: no new games; still matches cfbstats
 [team] Oregon State 2026: no new games; still matches cfbstats
 [team] Penn State 2026: no new games; still matches cfbstats
 [team] Pittsburgh 2026: no new games; still matches cfbstats
@@ -125,8 +115,7 @@ REFUSED: team-season SMU 2026: ESPN box scores disagree with cfbstats season tot
 [team] San Diego State 2026: no new games; still matches cfbstats
 [team] San José State 2026: no new games; still matches cfbstats
 [team] South Alabama 2026: no new games; still matches cfbstats
-STORED team South Carolina 2026: 13 games
-[team] South Carolina 2026: 13 games; matches cfbstats through 2026-12-29
+[team] South Carolina 2026: no new games; still matches cfbstats
 [team] Southern Miss 2026: no new games; still matches cfbstats
 [team] Stanford 2026: no new games; still matches cfbstats
 [team] Syracuse 2026: no new games; still matches cfbstats
@@ -142,8 +131,7 @@ STORED team South Carolina 2026: 13 games
 [team] Tulane 2026: no new games; still matches cfbstats
 [team] Tulsa 2026: no new games; still matches cfbstats
 [team] UAB 2026: no new games; still matches cfbstats
-STORED team UCF 2026: 13 games
-[team] UCF 2026: 13 games; matches cfbstats through 2026-12-29
+[team] UCF 2026: no new games; still matches cfbstats
 [team] UCLA 2026: no new games; still matches cfbstats
 [team] UNLV 2026: no new games; still matches cfbstats
 [team] USC 2026: no new games; still matches cfbstats
@@ -199,11 +187,11 @@ REFUSED: team-season UTSA 2024: ESPN box scores disagree with cfbstats season to
 REFUSED: team-season West Virginia 2024: ESPN box scores disagree with cfbstats season totals {'rush_yds': (2536, 2518)} (ESPN, cfbstats)
 [team] West Virginia 2024 REFUSED by validator
 [team] 2024: 134 registry teams; 124 sealed, 0 collected, 10 refused by the validator, 0 failed
-[natref] 2026 qb: 43 players stored (2 game logs fetched, 41 unchanged)
+[natref] 2026 qb: 43 players stored (0 game logs fetched, 43 unchanged)
 STORED natref 2026 qb: 43 players through 2026-12-29
-[natref] 2026 rb: 45 players stored (4 game logs fetched, 41 unchanged)
+[natref] 2026 rb: 45 players stored (0 game logs fetched, 45 unchanged)
 STORED natref 2026 rb: 45 players through 2026-12-29
-[natref] 2026 wr: 56 players stored (7 game logs fetched, 49 unchanged)
+[natref] 2026 wr: 56 players stored (0 game logs fetched, 56 unchanged)
 STORED natref 2026 wr: 56 players through 2026-12-29
 [natref] 2025 qb: sealed (45 players)
 [natref] 2025 rb: sealed (51 players)
