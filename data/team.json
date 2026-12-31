@@ -18562,11 +18562,28 @@
        "to_gained": 0,
        "third_conv": 4,
        "third_att": 9
+      },
+      {
+       "event": "401874428",
+       "date": "2026-12-30",
+       "opp": "Penn State",
+       "opp_id": "213",
+       "site": "N",
+       "pf": 20,
+       "pa": 27,
+       "result": "L 20-27",
+       "total_yds": 226,
+       "rush_yds": 111,
+       "pass_yds": 115,
+       "to_lost": 3,
+       "to_gained": 3,
+       "third_conv": 4,
+       "third_att": 18
       }
      ],
      "complete": false,
-     "retrieved_at": "2026-11-29T14:33+00:00",
-     "check": "cfbstats season totals matched through 2026-11-28",
+     "retrieved_at": "2026-12-31T01:20+00:00",
+     "check": "not cross-checked yet: cfbstats is through 2026-12-29, ESPN's latest game is 2026-12-30",
      "cfbstats_url": "https://cfbstats.com/2026/team/334/index.html"
     },
     "2025": {
@@ -38354,11 +38371,28 @@
        "to_gained": 1,
        "third_conv": 2,
        "third_att": 11
+      },
+      {
+       "event": "401874428",
+       "date": "2026-12-30",
+       "opp": "Kentucky",
+       "opp_id": "96",
+       "site": "N",
+       "pf": 27,
+       "pa": 20,
+       "result": "W 27-20",
+       "total_yds": 325,
+       "rush_yds": 118,
+       "pass_yds": 207,
+       "to_lost": 3,
+       "to_gained": 3,
+       "third_conv": 4,
+       "third_att": 15
       }
      ],
      "complete": false,
-     "retrieved_at": "2026-11-29T14:34+00:00",
-     "check": "cfbstats season totals matched through 2026-11-28, except third-down attempts 155 in ESPN box scores vs 154 on cfbstats",
+     "retrieved_at": "2026-12-31T01:20+00:00",
+     "check": "not cross-checked yet: cfbstats is through 2026-12-29, ESPN's latest game is 2026-12-30",
      "cfbstats_url": "https://cfbstats.com/2026/team/539/index.html"
     },
     "2025": {
@@ -89120,6 +89154,6 @@
    }
   ],
   "source_url": "https://www.espn.com/college-football/rankings",
-  "retrieved_at": "2026-12-30T22:29+00:00"
+  "retrieved_at": "2026-12-31T01:20+00:00"
  }
 }
