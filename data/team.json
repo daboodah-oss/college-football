@@ -25278,11 +25278,28 @@
        "to_gained": 2,
        "third_conv": 2,
        "third_att": 9
+      },
+      {
+       "event": "401874431",
+       "date": "2026-12-31",
+       "opp": "Baylor",
+       "opp_id": "239",
+       "site": "N",
+       "pf": 31,
+       "pa": 28,
+       "result": "W 31-28",
+       "total_yds": 393,
+       "rush_yds": 107,
+       "pass_yds": 286,
+       "to_lost": 1,
+       "to_gained": 2,
+       "third_conv": 9,
+       "third_att": 15
       }
      ],
      "complete": false,
-     "retrieved_at": "2026-11-29T14:33+00:00",
-     "check": "cfbstats season totals matched through 2026-11-28",
+     "retrieved_at": "2027-01-01T05:17+00:00",
+     "check": "not cross-checked yet: cfbstats is through 2026-12-30, ESPN's latest game is 2026-12-31",
      "cfbstats_url": "https://cfbstats.com/2026/team/434/index.html"
     },
     "2025": {
@@ -42591,11 +42608,28 @@
        "to_gained": 1,
        "third_conv": 6,
        "third_att": 14
+      },
+      {
+       "event": "401874431",
+       "date": "2026-12-31",
+       "opp": "Missouri",
+       "opp_id": "142",
+       "site": "N",
+       "pf": 28,
+       "pa": 31,
+       "result": "L 28-31",
+       "total_yds": 420,
+       "rush_yds": 150,
+       "pass_yds": 270,
+       "to_lost": 2,
+       "to_gained": 1,
+       "third_conv": 6,
+       "third_att": 12
       }
      ],
      "complete": false,
-     "retrieved_at": "2026-11-29T14:31+00:00",
-     "check": "cfbstats season totals matched through 2026-11-28",
+     "retrieved_at": "2027-01-01T05:16+00:00",
+     "check": "not cross-checked yet: cfbstats is through 2026-12-30, ESPN's latest game is 2026-12-31",
      "cfbstats_url": "https://cfbstats.com/2026/team/51/index.html"
     },
     "2024": {
@@ -89290,6 +89324,6 @@
    }
   ],
   "source_url": "https://www.espn.com/college-football/rankings",
-  "retrieved_at": "2027-01-01T00:59+00:00"
+  "retrieved_at": "2027-01-01T05:16+00:00"
  }
 }
