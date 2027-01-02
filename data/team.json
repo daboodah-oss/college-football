@@ -6686,8 +6686,8 @@
       }
      ],
      "complete": false,
-     "retrieved_at": "2027-01-01T01:00+00:00",
-     "check": "not cross-checked yet: cfbstats is through 2026-12-30, ESPN's latest game is 2026-12-31",
+     "retrieved_at": "2027-01-02T00:59+00:00",
+     "check": "cfbstats season totals matched through 2026-12-31",
      "cfbstats_url": "https://cfbstats.com/2026/team/110/index.html"
     },
     "2025": {
@@ -7344,8 +7344,8 @@
       }
      ],
      "complete": false,
-     "retrieved_at": "2027-01-01T01:00+00:00",
-     "check": "not cross-checked yet: cfbstats is through 2026-12-30, ESPN's latest game is 2026-12-31",
+     "retrieved_at": "2027-01-02T00:59+00:00",
+     "check": "cfbstats season totals matched through 2026-12-31, except rushing yards 1,832 in ESPN box scores vs 1,826 on cfbstats; passing yards 3,747 in ESPN box scores vs 3,752 on cfbstats; total yards 5,579 in ESPN box scores vs 5,578 on cfbstats",
      "cfbstats_url": "https://cfbstats.com/2026/team/657/index.html"
     },
     "2024": {
@@ -11874,8 +11874,8 @@
       }
      ],
      "complete": false,
-     "retrieved_at": "2027-01-01T01:00+00:00",
-     "check": "not cross-checked yet: cfbstats is through 2026-12-30, ESPN's latest game is 2026-12-31",
+     "retrieved_at": "2027-01-02T00:58+00:00",
+     "check": "cfbstats season totals matched through 2026-12-31",
      "cfbstats_url": "https://cfbstats.com/2026/team/235/index.html"
     },
     "2025": {
@@ -13896,11 +13896,28 @@
        "to_gained": 2,
        "third_conv": 6,
        "third_att": 14
+      },
+      {
+       "event": "401874342",
+       "date": "2027-01-01",
+       "opp": "BYU",
+       "opp_id": "252",
+       "site": "N",
+       "pf": 31,
+       "pa": 15,
+       "result": "W 31-15",
+       "total_yds": 369,
+       "rush_yds": 202,
+       "pass_yds": 167,
+       "to_lost": 1,
+       "to_gained": 2,
+       "third_conv": 7,
+       "third_att": 12
       }
      ],
      "complete": false,
-     "retrieved_at": "2026-12-06T22:05+00:00",
-     "check": "cfbstats season totals matched through 2026-12-05",
+     "retrieved_at": "2027-01-02T00:58+00:00",
+     "check": "not cross-checked yet: cfbstats is through 2026-12-31, ESPN's latest game is 2027-01-01",
      "cfbstats_url": "https://cfbstats.com/2026/team/257/index.html"
     },
     "2024": {
@@ -17904,11 +17921,28 @@
        "to_gained": 4,
        "third_conv": 6,
        "third_att": 9
+      },
+      {
+       "event": "401874320",
+       "date": "2027-01-01",
+       "opp": "Iowa",
+       "opp_id": "2294",
+       "site": "N",
+       "pf": 34,
+       "pa": 21,
+       "result": "W 34-21",
+       "total_yds": 476,
+       "rush_yds": 165,
+       "pass_yds": 311,
+       "to_lost": 3,
+       "to_gained": 1,
+       "third_conv": 5,
+       "third_att": 12
       }
      ],
      "complete": false,
-     "retrieved_at": "2026-11-29T14:34+00:00",
-     "check": "cfbstats season totals matched through 2026-11-28",
+     "retrieved_at": "2027-01-02T00:58+00:00",
+     "check": "not cross-checked yet: cfbstats is through 2026-12-31, ESPN's latest game is 2027-01-01",
      "cfbstats_url": "https://cfbstats.com/2026/team/513/index.html"
     },
     "2025": {
@@ -25298,8 +25332,8 @@
       }
      ],
      "complete": false,
-     "retrieved_at": "2027-01-01T05:17+00:00",
-     "check": "not cross-checked yet: cfbstats is through 2026-12-30, ESPN's latest game is 2026-12-31",
+     "retrieved_at": "2027-01-02T00:58+00:00",
+     "check": "cfbstats season totals matched through 2026-12-31",
      "cfbstats_url": "https://cfbstats.com/2026/team/434/index.html"
     },
     "2025": {
@@ -25990,8 +26024,8 @@
       }
      ],
      "complete": false,
-     "retrieved_at": "2027-01-01T01:00+00:00",
-     "check": "not cross-checked yet: cfbstats is through 2026-12-30, ESPN's latest game is 2026-12-31",
+     "retrieved_at": "2027-01-02T00:58+00:00",
+     "check": "cfbstats season totals matched through 2026-12-31, except rushing yards 2,002 in ESPN box scores vs 2,003 on cfbstats; total yards 5,716 in ESPN box scores vs 5,717 on cfbstats",
      "cfbstats_url": "https://cfbstats.com/2026/team/433/index.html"
     },
     "2025": {
@@ -29684,8 +29718,8 @@
       }
      ],
      "complete": false,
-     "retrieved_at": "2027-01-01T01:00+00:00",
-     "check": "not cross-checked yet: cfbstats is through 2026-12-30, ESPN's latest game is 2026-12-31",
+     "retrieved_at": "2027-01-02T00:58+00:00",
+     "check": "cfbstats season totals matched through 2026-12-31",
      "cfbstats_url": "https://cfbstats.com/2026/team/463/index.html"
     },
     "2024": {
@@ -42628,8 +42662,8 @@
       }
      ],
      "complete": false,
-     "retrieved_at": "2027-01-01T05:16+00:00",
-     "check": "not cross-checked yet: cfbstats is through 2026-12-30, ESPN's latest game is 2026-12-31",
+     "retrieved_at": "2027-01-02T00:57+00:00",
+     "check": "cfbstats season totals matched through 2026-12-31",
      "cfbstats_url": "https://cfbstats.com/2026/team/51/index.html"
     },
     "2024": {
@@ -46794,11 +46828,28 @@
        "to_gained": 2,
        "third_conv": 9,
        "third_att": 14
+      },
+      {
+       "event": "401874342",
+       "date": "2027-01-01",
+       "opp": "Georgia",
+       "opp_id": "61",
+       "site": "N",
+       "pf": 15,
+       "pa": 31,
+       "result": "L 15-31",
+       "total_yds": 257,
+       "rush_yds": 124,
+       "pass_yds": 133,
+       "to_lost": 2,
+       "to_gained": 1,
+       "third_conv": 5,
+       "third_att": 12
       }
      ],
      "complete": false,
-     "retrieved_at": "2026-12-19T22:38+00:00",
-     "check": "cfbstats season totals matched through 2026-12-18",
+     "retrieved_at": "2027-01-02T00:57+00:00",
+     "check": "not cross-checked yet: cfbstats is through 2026-12-31, ESPN's latest game is 2027-01-01",
      "cfbstats_url": "https://cfbstats.com/2026/team/77/index.html"
     },
     "2024": {
@@ -69554,11 +69605,28 @@
        "to_gained": 3,
        "third_conv": 5,
        "third_att": 15
+      },
+      {
+       "event": "401874320",
+       "date": "2027-01-01",
+       "opp": "Notre Dame",
+       "opp_id": "87",
+       "site": "N",
+       "pf": 21,
+       "pa": 34,
+       "result": "L 21-34",
+       "total_yds": 307,
+       "rush_yds": 103,
+       "pass_yds": 204,
+       "to_lost": 1,
+       "to_gained": 3,
+       "third_conv": 2,
+       "third_att": 12
       }
      ],
      "complete": false,
-     "retrieved_at": "2026-12-20T18:51+00:00",
-     "check": "cfbstats season totals matched through 2026-12-19",
+     "retrieved_at": "2027-01-02T00:58+00:00",
+     "check": "not cross-checked yet: cfbstats is through 2026-12-31, ESPN's latest game is 2027-01-01",
      "cfbstats_url": "https://cfbstats.com/2026/team/312/index.html"
     },
     "2025": {
@@ -89324,6 +89392,6 @@
    }
   ],
   "source_url": "https://www.espn.com/college-football/rankings",
-  "retrieved_at": "2027-01-01T05:16+00:00"
+  "retrieved_at": "2027-01-02T00:57+00:00"
  }
 }
